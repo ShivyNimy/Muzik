@@ -1,6 +1,7 @@
-/* Vercel serverless: GET /api/download-selected?ids=1,3,5 — ZIP of chosen tracks */
+/* Vercel serverless: GET /api/download-selected?ids=1,3,5 — ZIP of chosen tracks + lyrics */
 const fs = require("fs").promises;
 const { TRACKS, fileName, trackFilePath, buildPlaylistTxt, buildPlaylistM3u } = require("../lib/tracks");
+const { LYRICS, formatLyricsTxt } = require("../lib/lyrics");
 const { buildZip } = require("../lib/zip");
 
 module.exports = async (req, res) => {
@@ -21,6 +22,13 @@ module.exports = async (req, res) => {
     for (const t of selected) {
       const data = await fs.readFile(trackFilePath(process.cwd(), t));
       files.push({ name: `${folder}/${fileName(t)}`, data });
+      const lines = LYRICS[t.id];
+      if (lines) {
+        files.push({
+          name: `${folder}/lyrics/${fileName(t).replace(/\.mp3$/i, ".txt")}`,
+          data: Buffer.from(formatLyricsTxt(t, lines), "utf8")
+        });
+      }
     }
     const zip = buildZip(files);
     res.setHeader("Content-Type", "application/zip");

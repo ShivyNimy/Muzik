@@ -22,6 +22,122 @@
     { id: 16, title: "Sunrise Avenue",     artist: "Morning Club",  genre: "Chill",      duration: 26, size: 310176, url: "/tracks/16-sunrise-avenue.mp3",     cover: "/covers/16-sunrise-avenue.svg" }
   ];
 
+  var LYRICS = {
+    1: [
+      { t: 0,  section: "Verse",  text: "City wakes in electric blue" },
+      { t: 4,  section: "Verse",  text: "Chasing signals across the avenue" },
+      { t: 8,  section: "Verse",  text: "Every heartbeat locks into the glow" },
+      { t: 12, section: "Chorus", text: "Neon horizons calling out my name" },
+      { t: 16, section: "Chorus", text: "Dancing on frequencies we cannot tame" },
+      { t: 20, section: "Outro",  text: "Brighter than the dawn, we light the sky" }
+    ],
+    2: [
+      { t: 0,  section: "Verse",  text: "Headlights cutting through the midnight haze" },
+      { t: 4,  section: "Verse",  text: "Chrome reflections of our retro days" },
+      { t: 8,  section: "Chorus", text: "Midnight drive, no turning back tonight" },
+      { t: 13, section: "Chorus", text: "Cassette spinning under violet light" },
+      { t: 18, section: "Outro",  text: "Highway fades into the endless night" }
+    ],
+    3: [
+      { t: 0,  section: "Verse",  text: "Amber shadows stretching cross the floor" },
+      { t: 4,  section: "Verse",  text: "Warm breeze drifting through an open door" },
+      { t: 9,  section: "Chorus", text: "Hold onto this golden hour slow" },
+      { t: 14, section: "Chorus", text: "Let the quiet evening softly flow" },
+      { t: 19, section: "Outro",  text: "Resting in the amber afterglow" }
+    ],
+    4: [
+      { t: 0,  section: "Verse",  text: "Silver drops against the windowpane" },
+      { t: 4,  section: "Verse",  text: "Footsteps fading down a quiet lane" },
+      { t: 9,  section: "Chorus", text: "I hear your echoes in the falling rain" },
+      { t: 14, section: "Chorus", text: "Every memory calling once again" },
+      { t: 20, section: "Outro",  text: "Softly whispered till the clouds clear out" }
+    ],
+    5: [
+      { t: 0,  section: "Verse",  text: "Feel the bassline rising from the ground" },
+      { t: 4,  section: "Verse",  text: "Strobe lights flashing to the heavy sound" },
+      { t: 8,  section: "Chorus", text: "Feel the pulse, let the rhythm take control" },
+      { t: 13, section: "Chorus", text: "Hands up high, electric in our soul" },
+      { t: 18, section: "Outro",  text: "Moving as one until the morning comes" }
+    ],
+    6: [
+      { t: 0,  section: "Verse",  text: "Weightless drifting past the silver moon" },
+      { t: 6,  section: "Verse",  text: "Distant galaxies in quiet tune" },
+      { t: 12, section: "Chorus", text: "Underneath a sea of silent stars" },
+      { t: 18, section: "Chorus", text: "Time dissolves and every world is ours" },
+      { t: 23, section: "Outro",  text: "Floating gently through the endless calm" }
+    ],
+    7: [
+      { t: 0,  section: "Verse",  text: "Sparks fly higher in the freezing air" },
+      { t: 4,  section: "Verse",  text: "Stand our ground without a single fear" },
+      { t: 8,  section: "Chorus", text: "We are fire and ice colliding bright" },
+      { t: 13, section: "Chorus", text: "Breaking chains into the roaring night" },
+      { t: 18, section: "Outro",  text: "Unstoppable, burning like the sun" }
+    ],
+    8: [
+      { t: 0,  section: "Verse",  text: "Salt and sunlight on a summer shore" },
+      { t: 4,  section: "Verse",  text: "Waves are knocking at the harbor door" },
+      { t: 8,  section: "Chorus", text: "Catch the rhythm of the ocean breeze" },
+      { t: 13, section: "Chorus", text: "Singing freely underneath the palms and trees" },
+      { t: 17, section: "Outro",  text: "Blue horizons as far as eyes can see" }
+    ],
+    9: [
+      { t: 0,  section: "Verse",  text: "Concrete skyline shining after dark" },
+      { t: 4,  section: "Verse",  text: "Subway rumble and a streetlamp spark" },
+      { t: 9,  section: "Chorus", text: "City lights painting gold across the block" },
+      { t: 14, section: "Chorus", text: "Got the groove steady ticking like a clock" },
+      { t: 18, section: "Outro",  text: "Midnight stories echoing downtown" }
+    ],
+    10: [
+      { t: 0,  section: "Verse",  text: "Golden dunes beneath a crimson sky" },
+      { t: 4,  section: "Verse",  text: "Ancient melodies go drifting by" },
+      { t: 9,  section: "Chorus", text: "Like a desert rose blooming in the sand" },
+      { t: 14, section: "Chorus", text: "Timeless beauty in a sunlit land" },
+      { t: 19, section: "Outro",  text: "Warm winds carry songs across the night" }
+    ],
+    11: [
+      { t: 0,  section: "Verse",  text: "Lifting off beyond the atmosphere" },
+      { t: 5,  section: "Verse",  text: "Static clears and everything is clear" },
+      { t: 10, section: "Chorus", text: "Pull of gravity is pulling me to you" },
+      { t: 15, section: "Chorus", text: "Spinning orbits in a deeper shade of blue" },
+      { t: 20, section: "Outro",  text: "Zero weight as we cross the outer rim" }
+    ],
+    12: [
+      { t: 0,  section: "Verse",  text: "Slow down baby, let the record spin" },
+      { t: 5,  section: "Verse",  text: "Candlelight is dancing on your skin" },
+      { t: 10, section: "Chorus", text: "Underneath this velvet sky tonight" },
+      { t: 15, section: "Chorus", text: "Every chord is feeling smooth and right" },
+      { t: 20, section: "Outro",  text: "Stay right here until the morning breaks" }
+    ],
+    13: [
+      { t: 0,  section: "Verse",  text: "Engines roaring down the open lane" },
+      { t: 4,  section: "Verse",  text: "Steel and thunder cutting through the plain" },
+      { t: 8,  section: "Chorus", text: "Riding wild along the thunder road" },
+      { t: 13, section: "Chorus", text: "Turn it loud and watch the night explode" },
+      { t: 18, section: "Outro",  text: "Full speed ahead, never looking back" }
+    ],
+    14: [
+      { t: 0,  section: "Verse",  text: "Folded dreams across a painted sky" },
+      { t: 4,  section: "Verse",  text: "Catch the wind and watch the moments fly" },
+      { t: 8,  section: "Chorus", text: "We send our paper planes above the town" },
+      { t: 12, section: "Chorus", text: "Soaring high, we're never coming down" },
+      { t: 16, section: "Outro",  text: "Bright horizons waiting everywhere" }
+    ],
+    15: [
+      { t: 0,  section: "Verse",  text: "Sinking softly where the currents sleep" },
+      { t: 6,  section: "Verse",  text: "Hidden wonders in the quiet deep" },
+      { t: 12, section: "Chorus", text: "Lost inside the endless deep blue sea" },
+      { t: 18, section: "Chorus", text: "Peaceful silence sets the spirit free" },
+      { t: 23, section: "Outro",  text: "Stillness shimmering below the waves" }
+    ],
+    16: [
+      { t: 0,  section: "Verse",  text: "First pale ribbon of the morning sun" },
+      { t: 5,  section: "Verse",  text: "Coffee brewing and the day's begun" },
+      { t: 10, section: "Chorus", text: "Walking easy down on Sunrise Avenue" },
+      { t: 15, section: "Chorus", text: "Every step feels brand new with you" },
+      { t: 21, section: "Outro",  text: "Golden skies welcoming the day" }
+    ]
+  };
+
   /* ================= HELPERS ================= */
   function $(id) { return document.getElementById(id); }
   function fmtTime(sec) {
@@ -142,6 +258,7 @@
   var state = {
     queue: TRACKS.slice(),
     currentId: null,
+    lyricsTrackId: null,
     shuffle: false,
     repeat: false,
     genre: "All",
@@ -343,6 +460,7 @@
           '<div class="track-actions">' +
             '<button class="action-btn action-play" data-action="play">' + (isPlaying ? "⏸ Pause" : "▶ Play") + '</button>' +
             '<button class="action-btn action-download" data-action="download" title="Download ' + esc(t.title) + '">⬇️ MP3</button>' +
+            '<button class="action-btn action-lyrics" data-action="lyrics" title="Show lyrics for ' + esc(t.title) + '">📝</button>' +
             '<button class="action-btn action-fav' + (faved ? " faved" : "") + '" data-action="fav" title="Favorite">' + (faved ? "♥" : "♡") + '</button>' +
           '</div>' +
         '</div>' +
@@ -357,6 +475,7 @@
           var action = btn.getAttribute("data-action");
           if (action === "play") toggleTrack(id);
           else if (action === "download") downloadTrack(id, btn);
+          else if (action === "lyrics") openLyrics(id);
           else if (action === "fav") toggleFav(id);
           else if (action === "select") toggleSelect(id);
         });
@@ -420,6 +539,7 @@
     $("heroNowTitle").textContent = t.title;
     $("heroNowSub").textContent = t.artist + " • " + t.genre;
     updatePlayBtn(); renderLibrary(); updateFavUI();
+    if ($("lyricsPanel").classList.contains("open")) renderLyrics(id);
   }
 
   function toggleTrack(id) {
@@ -455,6 +575,11 @@
     $("playBtn").textContent = playing ? "⏸" : "▶";
     var eq = $("heroEq");
     if (eq) eq.classList.toggle("playing", playing);
+    var lpBtn = $("lyricsPlayBtn");
+    if (lpBtn) {
+      var lyricsPlaying = playing && state.lyricsTrackId === state.currentId;
+      lpBtn.textContent = lyricsPlaying ? "⏸ Pause" : "▶ Play";
+    }
   }
 
   audio.addEventListener("play", function () { updatePlayBtn(); renderLibrary(); });
@@ -468,6 +593,7 @@
     $("progress").value = d ? Math.round((audio.currentTime / d) * 1000) : 0;
     $("currentTime").textContent = fmtTime(audio.currentTime);
     $("duration").textContent = fmtTime(d);
+    updateActiveLyric();
   });
   audio.addEventListener("loadedmetadata", function () {
     $("duration").textContent = fmtTime(audio.duration);
@@ -651,6 +777,12 @@
           return r.arrayBuffer();
         }).then(function (buf) {
           files.push({ name: folderName + "/" + fileName(t), data: new Uint8Array(buf) });
+          if (LYRICS[t.id]) {
+            files.push({
+              name: folderName + "/lyrics/" + fileName(t).replace(/\.mp3$/i, ".txt"),
+              data: enc.encode(formatLyricsTxt(t, LYRICS[t.id]))
+            });
+          }
         });
       });
     });
@@ -739,15 +871,163 @@
   $("heroPlayAll").addEventListener("click", playAll);
   $("toolbarPlayAll").addEventListener("click", playAll);
 
+  /* ================= LYRICS ================= */
+  function formatLyricsTxt(track, lines) {
+    var header = track.title + " — " + track.artist + " (" + track.genre + ")\n" + "=".repeat(36) + "\n\n";
+    var lastSection = "";
+    var body = (lines || []).map(function (l) {
+      var prefix = l.section && l.section !== lastSection ? "\n[" + l.section + "]\n" : "";
+      lastSection = l.section || lastSection;
+      return prefix + l.text;
+    }).join("\n").trim();
+    return header + body + "\n";
+  }
+
+  function formatLyricsLrc(track, lines) {
+    var meta = "[ti:" + track.title + "]\n[ar:" + track.artist + "]\n[al:Muzik Library]\n\n";
+    var body = (lines || []).map(function (l) {
+      var m = Math.floor(l.t / 60);
+      var s = (l.t % 60).toFixed(2);
+      if (s.length < 5) s = "0" + s;
+      return "[" + (m < 10 ? "0" : "") + m + ":" + s + "]" + l.text;
+    }).join("\n");
+    return meta + body + "\n";
+  }
+
+  function renderLyrics(id) {
+    var t = TRACKS.find(function (x) { return x.id === id; });
+    if (!t) return;
+    state.lyricsTrackId = id;
+    var lines = LYRICS[id] || [];
+    $("lyricsCover").src = t.cover;
+    $("lyricsGenre").textContent = t.genre;
+    $("lyricsTitle").textContent = t.title;
+    $("lyricsArtist").textContent = t.artist + " • " + fmtTime(t.duration);
+
+    var body = $("lyricsBody");
+    if (!lines.length) {
+      body.innerHTML = '<p style="color:var(--muted);padding:1rem 0">Instrumental track — no lyrics available.</p>';
+    } else {
+      var lastSection = "";
+      body.innerHTML = lines.map(function (l, idx) {
+        var secHtml = l.section && l.section !== lastSection
+          ? '<div class="lyric-section">' + esc(l.section) + "</div>"
+          : "";
+        lastSection = l.section || lastSection;
+        return secHtml +
+          '<button class="lyric-line" data-idx="' + idx + '" data-time="' + l.t + '">' +
+            '<span class="lyric-time">' + fmtTime(l.t) + "</span>" +
+            '<span class="lyric-text">' + esc(l.text) + "</span>" +
+          "</button>";
+      }).join("");
+      body.querySelectorAll(".lyric-line").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var seekTo = parseFloat(btn.getAttribute("data-time")) || 0;
+          if (state.currentId !== id) {
+            playTrack(id);
+            audio.addEventListener("loadedmetadata", function onMeta() {
+              audio.removeEventListener("loadedmetadata", onMeta);
+              audio.currentTime = seekTo;
+            });
+          } else {
+            initVisualizer();
+            audio.currentTime = seekTo;
+            if (audio.paused) audio.play().catch(function () {});
+          }
+        });
+      });
+    }
+    updatePlayBtn();
+    updateActiveLyric();
+  }
+
+  function updateActiveLyric() {
+    var panel = $("lyricsPanel");
+    if (!panel || !panel.classList.contains("open")) return;
+    var lines = panel.querySelectorAll(".lyric-line");
+    if (!lines.length) return;
+    if (state.currentId !== state.lyricsTrackId) {
+      lines.forEach(function (el) { el.classList.remove("active", "past"); });
+      return;
+    }
+    var cur = audio.currentTime || 0;
+    var activeIdx = -1;
+    lines.forEach(function (el, i) {
+      var t = parseFloat(el.getAttribute("data-time")) || 0;
+      if (cur >= t) activeIdx = i;
+    });
+    lines.forEach(function (el, i) {
+      el.classList.toggle("active", i === activeIdx);
+      el.classList.toggle("past", activeIdx >= 0 && i < activeIdx);
+    });
+  }
+
+  function setLyricsOpen(open, id) {
+    if (open) {
+      setQueueOpen(false);
+      var targetId = id || state.currentId || (state.queue[0] && state.queue[0].id) || TRACKS[0].id;
+      renderLyrics(targetId);
+    }
+    $("lyricsPanel").classList.toggle("open", open);
+    $("lyricsPanel").setAttribute("aria-hidden", String(!open));
+    $("overlay").classList.toggle("show", open || $("queuePanel").classList.contains("open"));
+    $("playerLyrics").classList.toggle("active", open);
+  }
+
+  function openLyrics(id) { setLyricsOpen(true, id); }
+  function closeLyrics() { setLyricsOpen(false); }
+
+  $("playerLyrics").addEventListener("click", function () {
+    var isOpen = $("lyricsPanel").classList.contains("open");
+    if (isOpen && (!state.currentId || state.lyricsTrackId === state.currentId)) closeLyrics();
+    else openLyrics(state.currentId || (state.queue[0] && state.queue[0].id) || TRACKS[0].id);
+  });
+  $("heroLyricsBtn").addEventListener("click", function () {
+    openLyrics(state.currentId || (state.queue[0] && state.queue[0].id) || TRACKS[0].id);
+  });
+  $("lyricsClose").addEventListener("click", closeLyrics);
+  $("lyricsPlayBtn").addEventListener("click", function () {
+    if (state.lyricsTrackId) toggleTrack(state.lyricsTrackId);
+  });
+  $("lyricsCopyBtn").addEventListener("click", function () {
+    var t = TRACKS.find(function (x) { return x.id === state.lyricsTrackId; });
+    if (!t) return;
+    var txt = formatLyricsTxt(t, LYRICS[t.id] || []);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () { toast("📋 Lyrics copied to clipboard"); }).catch(function () { toast("Could not copy lyrics"); });
+    } else {
+      toast("Clipboard unavailable");
+    }
+  });
+  $("lyricsDlTxtBtn").addEventListener("click", function () {
+    var t = TRACKS.find(function (x) { return x.id === state.lyricsTrackId; });
+    if (!t) return;
+    var txt = formatLyricsTxt(t, LYRICS[t.id] || []);
+    saveBlob(new Blob([txt], { type: "text/plain;charset=utf-8" }), fileName(t).replace(/\.mp3$/i, " (Lyrics).txt"));
+    toast("⬇️ Saved lyrics (.txt)");
+  });
+  $("lyricsDlLrcBtn").addEventListener("click", function () {
+    var t = TRACKS.find(function (x) { return x.id === state.lyricsTrackId; });
+    if (!t) return;
+    var lrc = formatLyricsLrc(t, LYRICS[t.id] || []);
+    saveBlob(new Blob([lrc], { type: "text/plain;charset=utf-8" }), fileName(t).replace(/\.mp3$/i, ".lrc"));
+    toast("⬇️ Saved synced lyrics (.lrc)");
+  });
+
   /* ================= QUEUE / MENU ================= */
   function setQueueOpen(open) {
+    if (open) {
+      $("lyricsPanel").classList.remove("open");
+      $("lyricsPanel").setAttribute("aria-hidden", "true");
+      $("playerLyrics").classList.remove("active");
+    }
     $("queuePanel").classList.toggle("open", open);
-    $("overlay").classList.toggle("show", open);
+    $("overlay").classList.toggle("show", open || $("lyricsPanel").classList.contains("open"));
     $("queuePanel").setAttribute("aria-hidden", String(!open));
   }
   $("queueBtn").addEventListener("click", function () { setQueueOpen(true); });
   $("queueClose").addEventListener("click", function () { setQueueOpen(false); });
-  $("overlay").addEventListener("click", function () { setQueueOpen(false); });
+  $("overlay").addEventListener("click", function () { setQueueOpen(false); closeLyrics(); });
 
   $("hamburger").addEventListener("click", function () {
     var m = $("mobileMenu");
@@ -766,7 +1046,11 @@
       else if (audio.paused) audio.play().catch(function () {}); else audio.pause();
     } else if (e.key === "ArrowRight") playNext(false);
     else if (e.key === "ArrowLeft") playPrev();
-    else if (e.key === "Escape") { setQueueOpen(false); closeDlModal(); }
+    else if (e.key === "l" || e.key === "L") {
+      if ($("lyricsPanel").classList.contains("open")) closeLyrics();
+      else openLyrics(state.currentId || (state.queue[0] && state.queue[0].id) || TRACKS[0].id);
+    }
+    else if (e.key === "Escape") { setQueueOpen(false); closeLyrics(); closeDlModal(); }
   });
 
   /* ================= INIT ================= */

@@ -1,9 +1,10 @@
-/* Muzik server — static site (with HTTP Range streaming) + download APIs */
+/* Muzik server — static site (with HTTP Range streaming) + download & lyrics APIs */
 const http = require("http");
 const fs = require("fs");
 const fsp = fs.promises;
 const path = require("path");
 const { TRACKS, fileName, trackFilePath, buildPlaylistTxt, buildPlaylistM3u } = require("./lib/tracks");
+const { LYRICS, formatLyricsTxt, formatLyricsLrc } = require("./lib/lyrics");
 const { buildZip } = require("./lib/zip");
 
 const PORT = process.env.PORT || 3000;
@@ -83,6 +84,13 @@ async function buildTracksZip(tracks, folderName, heading) {
   for (const t of tracks) {
     const data = await fsp.readFile(trackFilePath(ROOT, t));
     files.push({ name: `${folderName}/${fileName(t)}`, data });
+    const lines = LYRICS[t.id];
+    if (lines) {
+      files.push({
+        name: `${folderName}/lyrics/${fileName(t).replace(/\.mp3$/i, ".txt")}`,
+        data: Buffer.from(formatLyricsTxt(t, lines), "utf8")
+      });
+    }
   }
   return buildZip(files);
 }
@@ -96,6 +104,26 @@ const server = http.createServer(async (req, res) => {
   if (pathname === "/api/tracks") {
     res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
     return res.end(JSON.stringify(TRACKS));
+  }
+
+  if (pathname === "/api/lyrics") {
+    const id = parseInt(url.searchParams.get("id"), 10);
+    const track = TRACKS.find((t) => t.id === id);
+    if (!track) {
+      res.writeHead(404, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify({ error: "Track not found" }));
+    }
+    const lines = LYRICS[track.id] || [];
+    res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+    return res.end(JSON.stringify({
+      id: track.id,
+      title: track.title,
+      artist: track.artist,
+      genre: track.genre,
+      lines,
+      text: formatLyricsTxt(track, lines),
+      lrc: formatLyricsLrc(track, lines)
+    }));
   }
 
   if (pathname === "/api/download") {

@@ -1,14 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
-    { "source": "/api/download-all", "destination": "/api/download-all.js" },
-    { "source": "/api/download-selected", "destination": "/api/download-selected.js" },
-    { "source": "/api/download", "destination": "/api/download.js" },
-    { "source": "/api/tracks", "destination": "/api/tracks.js" }
-  ],
   "functions": {
-    "api/download-all.js": { "maxDuration": 30, "includeFiles": "tracks/**" },
-    "api/download-selected.js": { "maxDuration": 30, "includeFiles": "tracks/**" },
-    "api/download.js": { "maxDuration": 15, "includeFiles": "tracks/**" }
+    "api/*.js": {
+      "includeFiles": "tracks/**"
+    }
   }
 }
