@@ -6,6 +6,11 @@ const { buildZip } = require("../lib/zip");
 
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
+  const estimatedBytes = TRACKS.reduce((sum, t) => sum + (t.size || 0), 0);
+  if (process.env.VERCEL && estimatedBytes > 4 * 1024 * 1024) {
+    res.statusCode = 413;
+    return res.json({ error: "ZIP exceeds Vercel 4.5 MB response limit", useBrowserZip: true, estimatedBytes });
+  }
   try {
     const folder = "muzik-all-music";
     const files = [

@@ -121,6 +121,7 @@ const server = http.createServer(async (req, res) => {
       title: track.title,
       artist: track.artist,
       genre: track.genre,
+      vocals: Boolean(track.vocals),
       lines,
       text: formatLyricsTxt(track, lines),
       lrc: formatLyricsLrc(track, lines)

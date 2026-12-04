@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="g9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <radialGradient id="rg9" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1a0e05" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="#1a0e05"/>
+  <rect width="400" height="400" rx="28" fill="url(#rg9)"/>
+  
+        <circle cx="200" cy="135" r="88" fill="url(#g9)" opacity="0.16"/>
+        <circle cx="200" cy="135" r="56" fill="none" stroke="#f59e0b" stroke-width="4" opacity="0.8"/>
+        <text x="200" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="42" font-weight="900" fill="#ffffff" opacity="0.95">VOCAL</text>
+        <rect x="38" y="198" width="12" height="59" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="62" y="157" width="12" height="100" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="86" y="201" width="12" height="56" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="110" y="160" width="12" height="97" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="134" y="204" width="12" height="53" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="158" y="163" width="12" height="94" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="182" y="207" width="12" height="50" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="206" y="166" width="12" height="91" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="230" y="210" width="12" height="47" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="254" y="169" width="12" height="88" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="278" y="213" width="12" height="44" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="302" y="172" width="12" height="85" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="326" y="216" width="12" height="41" rx="6" fill="url(#g9)" opacity="0.9"/><rect x="350" y="175" width="12" height="82" rx="6" fill="url(#g9)" opacity="0.9"/>
+        
+  <rect x="24" y="24" width="150" height="30" rx="15" fill="#000000" fill-opacity="0.52" stroke="#f59e0b" stroke-opacity="0.55"/>
+  <text x="99" y="44" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#ffffff">HIP-HOP</text>
+  <text x="28" y="336" font-family="system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" fill="#ffffff">Born a Rockstar</text>
+  <text x="28" y="366" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#cbd5e1">NEFFEX</text>
+</svg>

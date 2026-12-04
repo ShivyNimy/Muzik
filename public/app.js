@@ -6,399 +6,393 @@
   var TRACKS = [
     {
       "id": 1,
-      "title": "Neon Horizons",
-      "artist": "Aria Vale",
-      "genre": "Electronic",
-      "duration": 16,
-      "size": 129216,
-      "file": "01-neon-horizons.mp3",
-      "url": "/tracks/01-neon-horizons.mp3",
-      "cover": "/covers/01-neon-horizons.svg"
+      "title": "Tokyo Driftin'",
+      "artist": "KAZE",
+      "genre": "Drift Phonk",
+      "duration": 67,
+      "size": 800312,
+      "file": "01-tokyo-driftin.mp3",
+      "url": "/tracks/01-tokyo-driftin.mp3",
+      "cover": "/covers/01-tokyo-driftin.svg",
+      "vocals": false,
+      "license": "Original Multi-Stem Production (Free Studio Stems)"
     },
     {
       "id": 2,
-      "title": "Midnight Drive",
-      "artist": "KAIRO",
-      "genre": "Synthwave",
-      "duration": 14,
-      "size": 111936,
-      "file": "02-midnight-drive.mp3",
-      "url": "/tracks/02-midnight-drive.mp3",
-      "cover": "/covers/02-midnight-drive.svg"
+      "title": "Nightmare Cowbell",
+      "artist": "HXDES",
+      "genre": "Aggressive Phonk",
+      "duration": 62,
+      "size": 743249,
+      "file": "02-nightmare-cowbell.mp3",
+      "url": "/tracks/02-nightmare-cowbell.mp3",
+      "cover": "/covers/02-nightmare-cowbell.svg",
+      "vocals": false,
+      "license": "Original Multi-Stem Production (Free Studio Stems)"
     },
     {
       "id": 3,
-      "title": "Golden Hour",
-      "artist": "Luna Waves",
-      "genre": "Chill",
-      "duration": 17,
-      "size": 136128,
-      "file": "03-golden-hour.mp3",
-      "url": "/tracks/03-golden-hour.mp3",
-      "cover": "/covers/03-golden-hour.svg"
+      "title": "Montagem Velocity",
+      "artist": "MC PULSE",
+      "genre": "Brazilian Phonk",
+      "duration": 69,
+      "size": 825415,
+      "file": "03-montagem-velocity.mp3",
+      "url": "/tracks/03-montagem-velocity.mp3",
+      "cover": "/covers/03-montagem-velocity.svg",
+      "vocals": false,
+      "license": "Original Multi-Stem Production (Free Studio Stems)"
     },
     {
       "id": 4,
-      "title": "Echoes in the Rain",
-      "artist": "The Wanderers",
-      "genre": "Indie",
-      "duration": 15,
-      "size": 120384,
-      "file": "04-echoes-in-the-rain.mp3",
-      "url": "/tracks/04-echoes-in-the-rain.mp3",
-      "cover": "/covers/04-echoes-in-the-rain.svg"
+      "title": "Baile Underground",
+      "artist": "DJ KRONOS",
+      "genre": "Brazilian Phonk",
+      "duration": 68,
+      "size": 812444,
+      "file": "04-baile-underground.mp3",
+      "url": "/tracks/04-baile-underground.mp3",
+      "cover": "/covers/04-baile-underground.svg",
+      "vocals": false,
+      "license": "Original Multi-Stem Production (Free Studio Stems)"
     },
     {
       "id": 5,
-      "title": "Pulse",
-      "artist": "NOVA",
-      "genre": "Dance",
-      "duration": 16,
-      "size": 125184,
-      "file": "05-pulse.mp3",
-      "url": "/tracks/05-pulse.mp3",
-      "cover": "/covers/05-pulse.svg"
+      "title": "Midnight Rain Phonk",
+      "artist": "SHADE",
+      "genre": "Chill Phonk",
+      "duration": 67,
+      "size": 806378,
+      "file": "05-midnight-rain-phonk.mp3",
+      "url": "/tracks/05-midnight-rain-phonk.mp3",
+      "cover": "/covers/05-midnight-rain-phonk.svg",
+      "vocals": false,
+      "license": "Original Multi-Stem Production (Free Studio Stems)"
     },
     {
       "id": 6,
-      "title": "Silent Stars",
-      "artist": "Celeste",
-      "genre": "Ambient",
-      "duration": 13,
-      "size": 103680,
-      "file": "06-silent-stars.mp3",
-      "url": "/tracks/06-silent-stars.mp3",
-      "cover": "/covers/06-silent-stars.svg"
+      "title": "Turbo",
+      "artist": "Cxdy",
+      "genre": "Drift Phonk",
+      "duration": 167,
+      "size": 1671068,
+      "file": "06-turbo.mp3",
+      "url": "/tracks/06-turbo.mp3",
+      "cover": "/covers/06-turbo.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 7,
-      "title": "Fire & Ice",
-      "artist": "Blaze Theory",
-      "genre": "Rock",
-      "duration": 15,
-      "size": 123456,
-      "file": "07-fire-and-ice.mp3",
-      "url": "/tracks/07-fire-and-ice.mp3",
-      "cover": "/covers/07-fire-and-ice.svg"
+      "title": "Rage",
+      "artist": "Cxdy",
+      "genre": "Aggressive Phonk",
+      "duration": 126,
+      "size": 1262067,
+      "file": "07-rage.mp3",
+      "url": "/tracks/07-rage.mp3",
+      "cover": "/covers/07-rage.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 8,
-      "title": "Ocean Breeze",
-      "artist": "Marina Blue",
-      "genre": "Pop",
-      "duration": 13,
-      "size": 104640,
-      "file": "08-ocean-breeze.mp3",
-      "url": "/tracks/08-ocean-breeze.mp3",
-      "cover": "/covers/08-ocean-breeze.svg"
+      "title": "Phantom",
+      "artist": "Density & Time",
+      "genre": "Chill Phonk",
+      "duration": 181,
+      "size": 1809110,
+      "file": "08-phantom.mp3",
+      "url": "/tracks/08-phantom.mp3",
+      "cover": "/covers/08-phantom.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 9,
-      "title": "City Lights",
-      "artist": "Metro Soul",
+      "title": "Born a Rockstar",
+      "artist": "NEFFEX",
       "genre": "Hip-Hop",
-      "duration": 16,
-      "size": 130560,
-      "file": "09-city-lights.mp3",
-      "url": "/tracks/09-city-lights.mp3",
-      "cover": "/covers/09-city-lights.svg"
+      "duration": 205,
+      "size": 2054507,
+      "file": "09-born-a-rockstar.mp3",
+      "url": "/tracks/09-born-a-rockstar.mp3",
+      "cover": "/covers/09-born-a-rockstar.svg",
+      "vocals": true,
+      "license": "YouTube Audio Library / NEFFEX"
     },
     {
       "id": 10,
-      "title": "Desert Rose",
-      "artist": "Sahara Nights",
-      "genre": "World",
-      "duration": 14,
-      "size": 115968,
-      "file": "10-desert-rose.mp3",
-      "url": "/tracks/10-desert-rose.mp3",
-      "cover": "/covers/10-desert-rose.svg"
+      "title": "Manifest It",
+      "artist": "NEFFEX",
+      "genre": "Hip-Hop",
+      "duration": 187,
+      "size": 1872157,
+      "file": "10-manifest-it.mp3",
+      "url": "/tracks/10-manifest-it.mp3",
+      "cover": "/covers/10-manifest-it.svg",
+      "vocals": true,
+      "license": "YouTube Audio Library / NEFFEX"
     },
     {
       "id": 11,
-      "title": "Gravity",
-      "artist": "Orbit Nine",
-      "genre": "Electronic",
-      "duration": 17,
-      "size": 133248,
-      "file": "11-gravity.mp3",
-      "url": "/tracks/11-gravity.mp3",
-      "cover": "/covers/11-gravity.svg"
+      "title": "No Turning Back",
+      "artist": "NEFFEX",
+      "genre": "Rock",
+      "duration": 156,
+      "size": 1563330,
+      "file": "11-no-turning-back.mp3",
+      "url": "/tracks/11-no-turning-back.mp3",
+      "cover": "/covers/11-no-turning-back.svg",
+      "vocals": true,
+      "license": "YouTube Audio Library / NEFFEX"
     },
     {
       "id": 12,
-      "title": "Velvet Sky",
-      "artist": "Aurora Lane",
-      "genre": "R&B",
-      "duration": 17,
-      "size": 139200,
-      "file": "12-velvet-sky.mp3",
-      "url": "/tracks/12-velvet-sky.mp3",
-      "cover": "/covers/12-velvet-sky.svg"
+      "title": "Go Down Swinging",
+      "artist": "NEFFEX",
+      "genre": "Rock",
+      "duration": 179,
+      "size": 1790719,
+      "file": "12-go-down-swinging.mp3",
+      "url": "/tracks/12-go-down-swinging.mp3",
+      "cover": "/covers/12-go-down-swinging.svg",
+      "vocals": true,
+      "license": "YouTube Audio Library / NEFFEX"
     },
     {
       "id": 13,
-      "title": "Thunder Road",
-      "artist": "Iron Highway",
-      "genre": "Rock",
-      "duration": 15,
-      "size": 118272,
-      "file": "13-thunder-road.mp3",
-      "url": "/tracks/13-thunder-road.mp3",
-      "cover": "/covers/13-thunder-road.svg"
+      "title": "Til I Hear'em Say",
+      "artist": "NEFFEX",
+      "genre": "Pop",
+      "duration": 145,
+      "size": 1448738,
+      "file": "13-til-i-hearem-say.mp3",
+      "url": "/tracks/13-til-i-hearem-say.mp3",
+      "cover": "/covers/13-til-i-hearem-say.svg",
+      "vocals": true,
+      "license": "YouTube Audio Library / NEFFEX"
     },
     {
       "id": 14,
-      "title": "Paper Planes",
-      "artist": "Skyline Kids",
-      "genre": "Pop",
-      "duration": 12,
-      "size": 99648,
-      "file": "14-paper-planes.mp3",
-      "url": "/tracks/14-paper-planes.mp3",
-      "cover": "/covers/14-paper-planes.svg"
+      "title": "Free Me",
+      "artist": "NEFFEX",
+      "genre": "Electronic",
+      "duration": 138,
+      "size": 1379182,
+      "file": "14-free-me.mp3",
+      "url": "/tracks/14-free-me.mp3",
+      "cover": "/covers/14-free-me.svg",
+      "vocals": true,
+      "license": "YouTube Audio Library / NEFFEX"
     },
     {
       "id": 15,
-      "title": "Deep Blue",
-      "artist": "Abyssal",
-      "genre": "Ambient",
-      "duration": 13,
-      "size": 106368,
-      "file": "15-deep-blue.mp3",
-      "url": "/tracks/15-deep-blue.mp3",
-      "cover": "/covers/15-deep-blue.svg"
+      "title": "Drop",
+      "artist": "Anno Domini Beats",
+      "genre": "Hip-Hop",
+      "duration": 180,
+      "size": 1803696,
+      "file": "15-drop.mp3",
+      "url": "/tracks/15-drop.mp3",
+      "cover": "/covers/15-drop.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 16,
-      "title": "Sunrise Avenue",
-      "artist": "Morning Club",
-      "genre": "Chill",
-      "duration": 16,
-      "size": 125184,
-      "file": "16-sunrise-avenue.mp3",
-      "url": "/tracks/16-sunrise-avenue.mp3",
-      "cover": "/covers/16-sunrise-avenue.svg"
+      "title": "Animal Beast",
+      "artist": "SefChol",
+      "genre": "Hip-Hop",
+      "duration": 180,
+      "size": 1801890,
+      "file": "16-animal-beast.mp3",
+      "url": "/tracks/16-animal-beast.mp3",
+      "cover": "/covers/16-animal-beast.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 17,
-      "title": "Tokyo Driftin'",
-      "artist": "RXZOR",
-      "genre": "Drift Phonk",
-      "duration": 15,
-      "size": 120000,
-      "file": "17-tokyo-driftin.mp3",
-      "url": "/tracks/17-tokyo-driftin.mp3",
-      "cover": "/covers/17-tokyo-driftin.svg"
+      "title": "Love Aside",
+      "artist": "Patrick Patrikios",
+      "genre": "R&B",
+      "duration": 171,
+      "size": 1708926,
+      "file": "17-love-aside.mp3",
+      "url": "/tracks/17-love-aside.mp3",
+      "cover": "/covers/17-love-aside.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 18,
-      "title": "Nightmare Cowbell",
-      "artist": "Killa Mane",
-      "genre": "Aggressive Phonk",
-      "duration": 14,
-      "size": 115008,
-      "file": "18-nightmare-cowbell.mp3",
-      "url": "/tracks/18-nightmare-cowbell.mp3",
-      "cover": "/covers/18-nightmare-cowbell.svg"
+      "title": "Blue Dream",
+      "artist": "Cheel",
+      "genre": "R&B",
+      "duration": 164,
+      "size": 1641875,
+      "file": "18-blue-dream.mp3",
+      "url": "/tracks/18-blue-dream.mp3",
+      "cover": "/covers/18-blue-dream.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 19,
-      "title": "Montagem Velocity",
-      "artist": "MC Veloce",
-      "genre": "Brazilian Phonk",
-      "duration": 15,
-      "size": 123456,
-      "file": "19-montagem-velocity.mp3",
-      "url": "/tracks/19-montagem-velocity.mp3",
-      "cover": "/covers/19-montagem-velocity.svg"
+      "title": "Stars",
+      "artist": "JVNA",
+      "genre": "Pop",
+      "duration": 123,
+      "size": 1232854,
+      "file": "19-stars.mp3",
+      "url": "/tracks/19-stars.mp3",
+      "cover": "/covers/19-stars.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 20,
-      "title": "Shadow Racer",
-      "artist": "Ghostline",
-      "genre": "Drift Phonk",
-      "duration": 15,
-      "size": 118272,
-      "file": "20-shadow-racer.mp3",
-      "url": "/tracks/20-shadow-racer.mp3",
-      "cover": "/covers/20-shadow-racer.svg"
+      "title": "Demon",
+      "artist": "JVNA",
+      "genre": "Dance",
+      "duration": 156,
+      "size": 1563308,
+      "file": "20-demon.mp3",
+      "url": "/tracks/20-demon.mp3",
+      "cover": "/covers/20-demon.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 21,
-      "title": "Baile Underground",
-      "artist": "DJ Trovao",
-      "genre": "Brazilian Phonk",
-      "duration": 16,
-      "size": 125184,
-      "file": "21-baile-underground.mp3",
-      "url": "/tracks/21-baile-underground.mp3",
-      "cover": "/covers/21-baile-underground.svg"
+      "title": "Just Dance",
+      "artist": "Patrick Patrikios",
+      "genre": "Dance",
+      "duration": 158,
+      "size": 1583885,
+      "file": "21-just-dance.mp3",
+      "url": "/tracks/21-just-dance.mp3",
+      "cover": "/covers/21-just-dance.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 22,
-      "title": "Memphis Tape 99",
-      "artist": "Smoke Playa",
-      "genre": "Chill Phonk",
-      "duration": 16,
-      "size": 130560,
-      "file": "22-memphis-tape-99.mp3",
-      "url": "/tracks/22-memphis-tape-99.mp3",
-      "cover": "/covers/22-memphis-tape-99.svg"
+      "title": "Hyperspeed",
+      "artist": "Eveningland",
+      "genre": "Electronic",
+      "duration": 108,
+      "size": 1086586,
+      "file": "22-hyperspeed.mp3",
+      "url": "/tracks/22-hyperspeed.mp3",
+      "cover": "/covers/22-hyperspeed.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 23,
-      "title": "Turbo Overdrive",
-      "artist": "DXMON",
-      "genre": "Aggressive Phonk",
-      "duration": 14,
-      "size": 111936,
-      "file": "23-turbo-overdrive.mp3",
-      "url": "/tracks/23-turbo-overdrive.mp3",
-      "cover": "/covers/23-turbo-overdrive.svg"
+      "title": "Summer of 1984",
+      "artist": "RKVC",
+      "genre": "Synthwave",
+      "duration": 149,
+      "size": 1495226,
+      "file": "23-summer-of-1984.mp3",
+      "url": "/tracks/23-summer-of-1984.mp3",
+      "cover": "/covers/23-summer-of-1984.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 24,
-      "title": "Neon Touge",
-      "artist": "Akira Drift",
-      "genre": "Drift Phonk",
-      "duration": 15,
-      "size": 121728,
-      "file": "24-neon-touge.mp3",
-      "url": "/tracks/24-neon-touge.mp3",
-      "cover": "/covers/24-neon-touge.svg"
+      "title": "Lofi Study",
+      "artist": "FASSounds",
+      "genre": "Chill",
+      "duration": 147,
+      "size": 1475400,
+      "file": "24-lofi-study.mp3",
+      "url": "/tracks/24-lofi-study.mp3",
+      "cover": "/covers/24-lofi-study.svg",
+      "vocals": false,
+      "license": "Pixabay Music License"
     },
     {
       "id": 25,
-      "title": "Favela Pulse",
-      "artist": "Kaos BR",
-      "genre": "Brazilian Phonk",
-      "duration": 15,
-      "size": 121728,
-      "file": "25-favela-pulse.mp3",
-      "url": "/tracks/25-favela-pulse.mp3",
-      "cover": "/covers/25-favela-pulse.svg"
+      "title": "Storm Clouds",
+      "artist": "Purrple Cat",
+      "genre": "Chill",
+      "duration": 156,
+      "size": 1566579,
+      "file": "25-storm-clouds.mp3",
+      "url": "/tracks/25-storm-clouds.mp3",
+      "cover": "/covers/25-storm-clouds.svg",
+      "vocals": false,
+      "license": "CC BY-SA 3.0"
     },
     {
       "id": 26,
-      "title": "Midnight Rain Phonk",
-      "artist": "Velvet Mane",
-      "genre": "Chill Phonk",
-      "duration": 17,
-      "size": 133248,
-      "file": "26-midnight-rain-phonk.mp3",
-      "url": "/tracks/26-midnight-rain-phonk.mp3",
-      "cover": "/covers/26-midnight-rain-phonk.svg"
+      "title": "Spirit Blossom",
+      "artist": "Roman Belov",
+      "genre": "Chill",
+      "duration": 108,
+      "size": 1083341,
+      "file": "26-spirit-blossom.mp3",
+      "url": "/tracks/26-spirit-blossom.mp3",
+      "cover": "/covers/26-spirit-blossom.svg",
+      "vocals": false,
+      "license": "Pixabay Music License"
     },
     {
       "id": 27,
-      "title": "Demon Mode",
-      "artist": "VXNOM",
-      "genre": "Aggressive Phonk",
-      "duration": 14,
-      "size": 113472,
-      "file": "27-demon-mode.mp3",
-      "url": "/tracks/27-demon-mode.mp3",
-      "cover": "/covers/27-demon-mode.svg"
+      "title": "Bar Brawl",
+      "artist": "Bryan Teoh",
+      "genre": "Indie",
+      "duration": 123,
+      "size": 1228914,
+      "file": "27-bar-brawl.mp3",
+      "url": "/tracks/27-bar-brawl.mp3",
+      "cover": "/covers/27-bar-brawl.svg",
+      "vocals": false,
+      "license": "CC0 1.0 Public Domain (FreePD)"
     },
     {
       "id": 28,
-      "title": "Apex Runner",
-      "artist": "Nitrous",
-      "genre": "Drift Phonk",
-      "duration": 15,
-      "size": 116544,
-      "file": "28-apex-runner.mp3",
-      "url": "/tracks/28-apex-runner.mp3",
-      "cover": "/covers/28-apex-runner.svg"
+      "title": "Celebration",
+      "artist": "Alexander Nakarada",
+      "genre": "Indie",
+      "duration": 143,
+      "size": 1433258,
+      "file": "28-celebration.mp3",
+      "url": "/tracks/28-celebration.mp3",
+      "cover": "/covers/28-celebration.svg",
+      "vocals": false,
+      "license": "CC0 1.0 Public Domain (FreePD)"
     },
     {
       "id": 29,
-      "title": "No Mercy Tonight",
-      "artist": "Dante & Kira",
-      "genre": "Pop",
-      "duration": 13,
-      "size": 108096,
-      "file": "29-no-mercy-tonight.mp3",
-      "url": "/tracks/29-no-mercy-tonight.mp3",
-      "cover": "/covers/29-no-mercy-tonight.svg"
+      "title": "Sunset Riddim",
+      "artist": "Konrad OldMoney",
+      "genre": "World",
+      "duration": 93,
+      "size": 927311,
+      "file": "29-sunset-riddim.mp3",
+      "url": "/tracks/29-sunset-riddim.mp3",
+      "cover": "/covers/29-sunset-riddim.svg",
+      "vocals": false,
+      "license": "YouTube Audio Library"
     },
     {
       "id": 30,
-      "title": "Afterhours Call",
-      "artist": "Sienna Cross",
-      "genre": "R&B",
-      "duration": 17,
-      "size": 139200,
-      "file": "30-afterhours-call.mp3",
-      "url": "/tracks/30-afterhours-call.mp3",
-      "cover": "/covers/30-afterhours-call.svg"
-    },
-    {
-      "id": 31,
-      "title": "Crown & Gold",
-      "artist": "King Jay",
-      "genre": "Hip-Hop",
-      "duration": 16,
-      "size": 125184,
-      "file": "31-crown-and-gold.mp3",
-      "url": "/tracks/31-crown-and-gold.mp3",
-      "cover": "/covers/31-crown-and-gold.svg"
-    },
-    {
-      "id": 32,
-      "title": "Starlight Fever",
-      "artist": "Chloe Vance",
-      "genre": "Pop",
-      "duration": 17,
-      "size": 133248,
-      "file": "32-starlight-fever.mp3",
-      "url": "/tracks/32-starlight-fever.mp3",
-      "cover": "/covers/32-starlight-fever.svg"
-    },
-    {
-      "id": 33,
-      "title": "Cold Streets",
-      "artist": "London Haze",
-      "genre": "Hip-Hop",
-      "duration": 15,
-      "size": 116544,
-      "file": "33-cold-streets.mp3",
-      "url": "/tracks/33-cold-streets.mp3",
-      "cover": "/covers/33-cold-streets.svg"
-    },
-    {
-      "id": 34,
-      "title": "Electric Love",
-      "artist": "The Midnight Echo",
-      "genre": "Dance",
-      "duration": 16,
-      "size": 127104,
-      "file": "34-electric-love.mp3",
-      "url": "/tracks/34-electric-love.mp3",
-      "cover": "/covers/34-electric-love.svg"
-    },
-    {
-      "id": 35,
-      "title": "Broken Halo",
-      "artist": "Evan Brooks",
-      "genre": "Indie",
-      "duration": 14,
-      "size": 115968,
-      "file": "35-broken-halo.mp3",
-      "url": "/tracks/35-broken-halo.mp3",
-      "cover": "/covers/35-broken-halo.svg"
-    },
-    {
-      "id": 36,
-      "title": "Runaway Lights",
-      "artist": "Maya Sterling",
-      "genre": "Electronic",
-      "duration": 16,
-      "size": 129216,
-      "file": "36-runaway-lights.mp3",
-      "url": "/tracks/36-runaway-lights.mp3",
-      "cover": "/covers/36-runaway-lights.svg"
+      "title": "Black Knight",
+      "artist": "Rafael Krux",
+      "genre": "Ambient",
+      "duration": 142,
+      "size": 1425683,
+      "file": "30-black-knight.mp3",
+      "url": "/tracks/30-black-knight.mp3",
+      "cover": "/covers/30-black-knight.svg",
+      "vocals": false,
+      "license": "CC0 1.0 Public Domain (FreePD)"
     }
   ];
 
@@ -406,973 +400,1446 @@
     "1": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "City wakes in electric blue"
+        "section": "Intro",
+        "text": "[Instrumental] Atmospheric intro — vinyl texture & filtered synth (Drift Phonk)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Chasing signals across the avenue"
+        "t": 7,
+        "section": "Build-Up",
+        "text": "[Snare Roll & Riser] Building tension into the drop"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Neon horizons calling out my name"
+        "t": 11,
+        "section": "Drop 1",
+        "text": "[Main Drop] Heavy 808 slide, kick punch & cowbell hook (KAZE)"
       },
       {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Dancing on frequencies we cannot tame"
+        "t": 33,
+        "section": "Breakdown",
+        "text": "[Breakdown] Half-time atmosphere & rising tension"
       },
       {
-        "t": 13,
+        "t": 41,
+        "section": "Drop 2",
+        "text": "[Double Drop] Full-energy octave cowbell & sidechained sub bass"
+      },
+      {
+        "t": 63,
         "section": "Outro",
-        "text": "Brighter than the dawn, we light the sky"
+        "text": "[Outro] Beat fade-out"
       }
     ],
     "2": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Headlights cutting through the midnight haze"
+        "section": "Intro",
+        "text": "[Instrumental] Atmospheric intro — vinyl texture & filtered synth (Aggressive Phonk)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Chrome reflections of our retro days"
+        "t": 7,
+        "section": "Build-Up",
+        "text": "[Snare Roll & Riser] Building tension into the drop"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Midnight drive, no turning back tonight"
+        "t": 10,
+        "section": "Drop 1",
+        "text": "[Main Drop] Heavy 808 slide, kick punch & cowbell hook (HXDES)"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Cassette spinning under violet light"
+        "t": 31,
+        "section": "Breakdown",
+        "text": "[Breakdown] Half-time atmosphere & rising tension"
       },
       {
-        "t": 12,
+        "t": 38,
+        "section": "Drop 2",
+        "text": "[Double Drop] Full-energy octave cowbell & sidechained sub bass"
+      },
+      {
+        "t": 58,
         "section": "Outro",
-        "text": "Highway fades into the endless night"
+        "text": "[Outro] Beat fade-out"
       }
     ],
     "3": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Amber shadows stretching cross the floor"
-      },
-      {
-        "t": 4,
-        "section": "Verse",
-        "text": "Warm breeze drifting through an open door"
+        "section": "Intro",
+        "text": "[Instrumental] Atmospheric intro — vinyl texture & filtered synth (Brazilian Phonk)"
       },
       {
         "t": 8,
-        "section": "Chorus",
-        "text": "Hold onto this golden hour slow"
+        "section": "Build-Up",
+        "text": "[Snare Roll & Riser] Building tension into the drop"
       },
       {
         "t": 11,
-        "section": "Chorus",
-        "text": "Let the quiet evening softly flow"
+        "section": "Drop 1",
+        "text": "[Main Drop] Heavy 808 slide, kick punch & cowbell hook (MC PULSE)"
       },
       {
-        "t": 14,
+        "t": 34,
+        "section": "Breakdown",
+        "text": "[Breakdown] Half-time atmosphere & rising tension"
+      },
+      {
+        "t": 42,
+        "section": "Drop 2",
+        "text": "[Double Drop] Full-energy octave cowbell & sidechained sub bass"
+      },
+      {
+        "t": 65,
         "section": "Outro",
-        "text": "Resting in the amber afterglow"
+        "text": "[Outro] Beat fade-out"
       }
     ],
     "4": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Silver drops against the windowpane"
+        "section": "Intro",
+        "text": "[Instrumental] Atmospheric intro — vinyl texture & filtered synth (Brazilian Phonk)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Footsteps fading down a quiet lane"
+        "t": 8,
+        "section": "Build-Up",
+        "text": "[Snare Roll & Riser] Building tension into the drop"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "I hear your echoes in the falling rain"
+        "t": 11,
+        "section": "Drop 1",
+        "text": "[Main Drop] Heavy 808 slide, kick punch & cowbell hook (DJ KRONOS)"
       },
       {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Every memory calling once again"
+        "t": 34,
+        "section": "Breakdown",
+        "text": "[Breakdown] Half-time atmosphere & rising tension"
       },
       {
-        "t": 13,
+        "t": 41,
+        "section": "Drop 2",
+        "text": "[Double Drop] Full-energy octave cowbell & sidechained sub bass"
+      },
+      {
+        "t": 64,
         "section": "Outro",
-        "text": "Softly whispered till the clouds clear out"
+        "text": "[Outro] Beat fade-out"
       }
     ],
     "5": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Feel the bassline rising from the ground"
+        "section": "Intro",
+        "text": "[Instrumental] Atmospheric intro — vinyl texture & filtered synth (Chill Phonk)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Strobe lights flashing to the heavy sound"
+        "t": 11,
+        "section": "Build-Up",
+        "text": "[Snare Roll & Riser] Building tension into the drop"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Feel the pulse, let the rhythm take control"
+        "t": 17,
+        "section": "Drop 1",
+        "text": "[Main Drop] Heavy 808 slide, kick punch & cowbell hook (SHADE)"
       },
       {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Hands up high, electric in our soul"
+        "t": 39,
+        "section": "Breakdown",
+        "text": "[Breakdown] Half-time atmosphere & rising tension"
       },
       {
-        "t": 13,
+        "t": 45,
+        "section": "Drop 2",
+        "text": "[Double Drop] Full-energy octave cowbell & sidechained sub bass"
+      },
+      {
+        "t": 61,
         "section": "Outro",
-        "text": "Moving as one until the morning comes"
+        "text": "[Outro] Beat fade-out"
       }
     ],
     "6": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Weightless drifting past the silver moon"
+        "section": "Intro",
+        "text": "[Instrumental] Turbo by Cxdy (Drift Phonk)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Distant galaxies in quiet tune"
+        "t": 16,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Underneath a sea of silent stars"
+        "t": 88,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Time dissolves and every world is ours"
+        "t": 100,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 11,
+        "t": 155,
         "section": "Outro",
-        "text": "Floating gently through the endless calm"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "7": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Sparks fly higher in the freezing air"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Stand our ground without a single fear"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "We are fire and ice colliding bright"
-      },
-      {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Breaking chains into the roaring night"
+        "section": "Intro",
+        "text": "[Instrumental] Rage by Cxdy (Aggressive Phonk)"
       },
       {
         "t": 12,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
+      },
+      {
+        "t": 44,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
+      },
+      {
+        "t": 56,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
+      },
+      {
+        "t": 114,
         "section": "Outro",
-        "text": "Unstoppable, burning like the sun"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "8": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Salt and sunlight on a summer shore"
+        "section": "Intro",
+        "text": "[Instrumental] Phantom by Density & Time (Chill Phonk)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Waves are knocking at the harbor door"
+        "t": 8,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Catch the rhythm of the ocean breeze"
+        "t": 112,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Singing freely underneath the palms and trees"
+        "t": 124,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 11,
+        "t": 169,
         "section": "Outro",
-        "text": "Blue horizons as far as eyes can see"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "9": [
       {
-        "t": 0,
-        "section": "Verse",
-        "text": "Concrete skyline shining after dark"
+        "t": 8,
+        "section": "Intro Hook",
+        "text": "I got the cash in the bag, stadium packed"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Subway rumble and a streetlamp spark"
+        "t": 11,
+        "section": "Intro Hook",
+        "text": "Born a rockstar in this life, gonna live it up"
       },
       {
-        "t": 6,
+        "t": 14,
+        "section": "Intro Hook",
+        "text": "On the attack, baby, I'm bad"
+      },
+      {
+        "t": 16,
+        "section": "Intro Hook",
+        "text": "I just wanna get caught up in this life"
+      },
+      {
+        "t": 18,
+        "section": "Intro Hook",
+        "text": "I'm crazy, I'm mad, do it, no cap"
+      },
+      {
+        "t": 20,
+        "section": "Intro Hook",
+        "text": "Only got one, so you better go live it up"
+      },
+      {
+        "t": 22,
+        "section": "Intro Hook",
+        "text": "Cash in the bag, stadium packed, baby, I'm bad"
+      },
+      {
+        "t": 27,
+        "section": "Verse 1",
+        "text": "Yo, I just wanna stay bad, stay mad"
+      },
+      {
+        "t": 29,
+        "section": "Verse 1",
+        "text": "Chip on my shoulder 'cause they treat me like an outcast"
+      },
+      {
+        "t": 31,
+        "section": "Verse 1",
+        "text": "I ain't gonna take that, stay back, I'll be swingin' hard"
+      },
+      {
+        "t": 34,
+        "section": "Verse 1",
+        "text": "Till the hits come in all caps, I ain't gonna lay back"
+      },
+      {
+        "t": 36,
+        "section": "Verse 1",
+        "text": "Pray that someone's gonna help me, ain't nobody like that"
+      },
+      {
+        "t": 39,
+        "section": "Verse 1",
+        "text": "I ain't gonna wait, that's all fact, give me one shot"
+      },
+      {
+        "t": 42,
+        "section": "Verse 1",
+        "text": "And I'll never give the throne back"
+      },
+      {
+        "t": 44,
+        "section": "Verse 1",
+        "text": "I'm sick of being cautious, I'ma go cause some pain"
+      },
+      {
+        "t": 47,
+        "section": "Verse 1",
+        "text": "Can't stop this, I'ma steal everybody's lane, call it shoplift"
+      },
+      {
+        "t": 50,
+        "section": "Verse 1",
+        "text": "Sick of hearing everyone complain when they thoughtless"
+      },
+      {
+        "t": 54,
+        "section": "Verse 1",
+        "text": "Taste the pain, it's like candy canes, it makes me go change"
+      },
+      {
+        "t": 57,
+        "section": "Verse 1",
+        "text": "Into a better frame, into a better name"
+      },
+      {
+        "t": 60,
+        "section": "Verse 1",
+        "text": "Society's insane, we all live for fame, yeah"
+      },
+      {
+        "t": 63,
         "section": "Chorus",
-        "text": "City lights painting gold across the block"
+        "text": "I got the cash in the bag, stadium packed"
       },
       {
-        "t": 10,
+        "t": 65,
         "section": "Chorus",
-        "text": "Got the groove steady ticking like a clock"
+        "text": "Born a rockstar in this life, gonna live it up"
       },
       {
-        "t": 13,
+        "t": 68,
+        "section": "Chorus",
+        "text": "On the attack, baby, I'm bad, caught up in this life"
+      },
+      {
+        "t": 71,
+        "section": "Chorus",
+        "text": "I'm crazy, I'm mad, do it, no cap, better go live it up"
+      },
+      {
+        "t": 75,
+        "section": "Drop",
+        "text": "[Guitar & 808 Drop — Born a Rockstar]"
+      },
+      {
+        "t": 124,
+        "section": "Verse 2",
+        "text": "I won't obey, you cannot tell me what I cannot say"
+      },
+      {
+        "t": 128,
+        "section": "Verse 2",
+        "text": "I'm here to last, oh yeah, I'm here to stay"
+      },
+      {
+        "t": 131,
+        "section": "Chorus",
+        "text": "I got the cash in the bag, stadium packed"
+      },
+      {
+        "t": 134,
+        "section": "Chorus",
+        "text": "Born a rockstar in this life, gonna live it up"
+      },
+      {
+        "t": 138,
+        "section": "Chorus",
+        "text": "I just wanna get caught up in this life"
+      },
+      {
+        "t": 141,
+        "section": "Chorus",
+        "text": "I'm crazy, I'm mad, do it, no cap, better go live it up"
+      },
+      {
+        "t": 145,
         "section": "Outro",
-        "text": "Midnight stories echoing downtown"
+        "text": "Cash in the bag, stadium packed, baby, I'm bad"
       }
     ],
     "10": [
       {
-        "t": 0,
-        "section": "Verse",
-        "text": "Golden dunes beneath a crimson sky"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Ancient melodies go drifting by"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Like a desert rose blooming in the sand"
+        "t": 7,
+        "section": "Verse 1",
+        "text": "I wake up every minute with the fever dreams"
       },
       {
         "t": 9,
-        "section": "Chorus",
-        "text": "Timeless beauty in a sunlit land"
+        "section": "Verse 1",
+        "text": "I push a mind to a limit where it needs to feed"
       },
       {
-        "t": 12,
-        "section": "Outro",
-        "text": "Warm winds carry songs across the night"
+        "t": 11,
+        "section": "Verse 1",
+        "text": "I work blind, got vision, I don't need to see"
+      },
+      {
+        "t": 13,
+        "section": "Verse 1",
+        "text": "I'm pickin' mind over matter, I believe in me"
+      },
+      {
+        "t": 15,
+        "section": "Verse 1",
+        "text": "I need to find more hours in the day to breathe"
+      },
+      {
+        "t": 17,
+        "section": "Verse 1",
+        "text": "Need to find more power in the way I be"
+      },
+      {
+        "t": 19,
+        "section": "Verse 1",
+        "text": "And when my mind turn sour with the painful scenes"
+      },
+      {
+        "t": 20,
+        "section": "Verse 1",
+        "text": "I need to scream out louder, can't stop me"
+      },
+      {
+        "t": 22,
+        "section": "Verse 1",
+        "text": "I wanna be the greatest like Rocky, leave 'em hatin' like a hobby"
+      },
+      {
+        "t": 25,
+        "section": "Verse 1",
+        "text": "I'm out here makin' moves like a lobby, if you ain't with me it's your loss, see"
+      },
+      {
+        "t": 28,
+        "section": "Verse 1",
+        "text": "Got my mind on the facts, python grab what I like real fast"
+      },
+      {
+        "t": 31,
+        "section": "Verse 1",
+        "text": "Everything I attack, everything that I lack, I see matter fact"
+      },
+      {
+        "t": 36,
+        "section": "Pre-Chorus",
+        "text": "'Cause I'm my own worst enemy, only if I let it be"
+      },
+      {
+        "t": 43,
+        "section": "Pre-Chorus",
+        "text": "I can control anything, if I think carefully I control my destiny"
+      },
+      {
+        "t": 52,
+        "section": "Chorus",
+        "text": "Deep up in my mind, I manifest it"
+      },
+      {
+        "t": 56,
+        "section": "Chorus",
+        "text": "Every morning I wake up obsessed and"
+      },
+      {
+        "t": 60,
+        "section": "Chorus",
+        "text": "Everything I do, I do the best, deep within my mind I manifest it"
+      },
+      {
+        "t": 66,
+        "section": "Drop",
+        "text": "[Heavy Bass & Synth Drop]"
+      },
+      {
+        "t": 105,
+        "section": "Verse 2",
+        "text": "Better love me, look what I'm becoming, in my mind I'm running"
+      },
+      {
+        "t": 111,
+        "section": "Verse 2",
+        "text": "Better thoughts are coming and my mind is like a reflex"
+      },
+      {
+        "t": 116,
+        "section": "Verse 2",
+        "text": "It knows just what I need next, turn my thoughts into a real threat"
+      },
+      {
+        "t": 122,
+        "section": "Pre-Chorus",
+        "text": "'Cause I'm my own worst enemy, only if I let it be"
+      },
+      {
+        "t": 125,
+        "section": "Pre-Chorus",
+        "text": "I can control anything, if I just think carefully I control my destiny"
+      },
+      {
+        "t": 135,
+        "section": "Chorus",
+        "text": "Deep up in my mind, I manifest it"
+      },
+      {
+        "t": 139,
+        "section": "Chorus",
+        "text": "Every morning I wake up obsessed and"
+      },
+      {
+        "t": 144,
+        "section": "Drop",
+        "text": "[Final Anthem Drop — Manifest It]"
       }
     ],
     "11": [
       {
-        "t": 0,
-        "section": "Verse",
-        "text": "Lifting off beyond the atmosphere"
-      },
-      {
         "t": 4,
-        "section": "Verse",
-        "text": "Static clears and everything is clear"
-      },
-      {
-        "t": 7,
-        "section": "Chorus",
-        "text": "Pull of gravity is pulling me to you"
+        "section": "Verse 1",
+        "text": "Yeah, sometimes I get so mad, there's no controllin' me"
       },
       {
         "t": 11,
-        "section": "Chorus",
-        "text": "Spinning orbits in a deeper shade of blue"
+        "section": "Verse 1",
+        "text": "My thoughts get so bad, I'm like I might grab a bat"
       },
       {
         "t": 14,
+        "section": "Verse 1",
+        "text": "I don't know my wrath, my blood boils over like, oh God, here it goes"
+      },
+      {
+        "t": 18,
+        "section": "Verse 1",
+        "text": "I lost all feeling from my head to my toes"
+      },
+      {
+        "t": 20,
+        "section": "Verse 1",
+        "text": "You said some things that I can't let go, stay tuned for the rest of the show"
+      },
+      {
+        "t": 25,
+        "section": "Verse 1",
+        "text": "So have you ever felt betrayed? Switches how you see things, somethin' needs change"
+      },
+      {
+        "t": 30,
+        "section": "Verse 1",
+        "text": "'Cause you got me messed up, let me show you what's up, enough is enough"
+      },
+      {
+        "t": 34,
+        "section": "Pre-Chorus",
+        "text": "I'll take a face full of pavement just to make a statement"
+      },
+      {
+        "t": 39,
+        "section": "Pre-Chorus",
+        "text": "I know there's no turning back"
+      },
+      {
+        "t": 42,
+        "section": "Pre-Chorus",
+        "text": "Oh God, adrenaline wasted, so mad I can taste it, no turning back"
+      },
+      {
+        "t": 48,
+        "section": "Chorus",
+        "text": "Ayo, ayo, I'll do what it takes, I ain't makin' mistakes like that"
+      },
+      {
+        "t": 56,
+        "section": "Chorus",
+        "text": "Ayo, ayo, I'll lose my mind, I go crazy when I'm mad"
+      },
+      {
+        "t": 63,
+        "section": "Chorus",
+        "text": "Ayo, ayo, now that I'm gone, yeah, I know there's no turning back"
+      },
+      {
+        "t": 74,
+        "section": "Chorus",
+        "text": "Ayo, ayo, now that I'm gone, yeah, I know there's no turning back"
+      },
+      {
+        "t": 89,
+        "section": "Verse 2",
+        "text": "I don't take no smoke, I'ma poke a hole through you, chokin's overdue"
+      },
+      {
+        "t": 93,
+        "section": "Verse 2",
+        "text": "Come at me and you won't get any older dude"
+      },
+      {
+        "t": 97,
+        "section": "Verse 2",
+        "text": "Heatin' up inside of me, blood so violently, thanks for trying me"
+      },
+      {
+        "t": 100,
+        "section": "Verse 2",
+        "text": "Now it's finally time to see how this rivalry becomes my dynasty"
+      },
+      {
+        "t": 106,
+        "section": "Pre-Chorus",
+        "text": "I'll take a face full of pavement, I know there's no turning back"
+      },
+      {
+        "t": 119,
+        "section": "Chorus",
+        "text": "Ayo, ayo, I'll do what it takes, I ain't makin' mistakes like that"
+      },
+      {
+        "t": 131,
+        "section": "Chorus",
+        "text": "Ayo, ayo, now that I'm gone, yeah, I know there's no turning back"
+      },
+      {
+        "t": 143,
         "section": "Outro",
-        "text": "Zero weight as we cross the outer rim"
+        "text": "Now that I'm gone, yeah, I know there's no turning back"
       }
     ],
     "12": [
       {
-        "t": 0,
-        "section": "Verse",
-        "text": "Slow down baby, let the record spin"
-      },
-      {
-        "t": 4,
-        "section": "Verse",
-        "text": "Candlelight is dancing on your skin"
-      },
-      {
-        "t": 8,
+        "t": 20,
         "section": "Chorus",
-        "text": "Underneath this velvet sky tonight"
+        "text": "I wanna taste the pain, I think I'm seein' all red"
       },
       {
-        "t": 11,
+        "t": 24,
         "section": "Chorus",
-        "text": "Every chord is feeling smooth and right"
+        "text": "Two bullets in the gun, one shot to the head"
       },
       {
-        "t": 14,
+        "t": 27,
+        "section": "Chorus",
+        "text": "I need a blank space 'cause everything is a threat"
+      },
+      {
+        "t": 31,
+        "section": "Chorus",
+        "text": "But I'd never back down, man, I'd rather be dead"
+      },
+      {
+        "t": 34,
+        "section": "Chorus",
+        "text": "I'ma rock this life 'til I take my last breath"
+      },
+      {
+        "t": 38,
+        "section": "Chorus",
+        "text": "I wanna make a change, got one life left, gonna go down swinging, don't forget"
+      },
+      {
+        "t": 48,
+        "section": "Verse 1",
+        "text": "Everything is so boring, can't get up in the morning"
+      },
+      {
+        "t": 54,
+        "section": "Verse 1",
+        "text": "I'm so sick of the mundane and routine, gonna break without warning"
+      },
+      {
+        "t": 62,
+        "section": "Chorus",
+        "text": "I wanna taste the pain, I think I'm seein' all red"
+      },
+      {
+        "t": 66,
+        "section": "Chorus",
+        "text": "Need a blank space 'cause everything is a threat"
+      },
+      {
+        "t": 71,
+        "section": "Chorus",
+        "text": "I'ma rock this life 'til I take my last breath"
+      },
+      {
+        "t": 76,
+        "section": "Chorus",
+        "text": "Got one life left, so I'm gonna go down swinging, don't you forget"
+      },
+      {
+        "t": 87,
+        "section": "Verse 2",
+        "text": "I've gotta find a new purpose, something actually worth it"
+      },
+      {
+        "t": 93,
+        "section": "Verse 2",
+        "text": "Look in the mirror and like what I see, sick of feeling so worthless"
+      },
+      {
+        "t": 102,
+        "section": "Bridge",
+        "text": "You wanna sink or swim? I'm gonna go down swinging"
+      },
+      {
+        "t": 106,
+        "section": "Bridge",
+        "text": "Look deep within, I get lost in the feeling"
+      },
+      {
+        "t": 109,
+        "section": "Bridge",
+        "text": "I just need a win, time to make a change and I can take the pain"
+      },
+      {
+        "t": 113,
+        "section": "Bridge",
+        "text": "You wanna sink or swim? I'm gonna go down swinging"
+      },
+      {
+        "t": 118,
+        "section": "Bridge",
+        "text": "Gonna find my meaning, I can make a change, I wanna play the game"
+      },
+      {
+        "t": 127,
         "section": "Outro",
-        "text": "Stay right here until the morning breaks"
+        "text": "Gonna go down swinging, lost in the feeling"
+      },
+      {
+        "t": 135,
+        "section": "Outro",
+        "text": "Time to make a change, I wanna play the game, yeah"
       }
     ],
     "13": [
       {
-        "t": 0,
-        "section": "Verse",
-        "text": "Engines roaring down the open lane"
+        "t": 2,
+        "section": "Intro",
+        "text": "Oh, oh, la-dah-la-dah-dah-dah-dah"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Steel and thunder cutting through the plain"
+        "t": 11,
+        "section": "Verse 1",
+        "text": "Ice in my veins, I've been drivin' this train"
       },
       {
-        "t": 6,
+        "t": 14,
+        "section": "Verse 1",
+        "text": "Years in this lane, there's no stoppin' this flame"
+      },
+      {
+        "t": 16,
+        "section": "Verse 1",
+        "text": "'Cause I came to the game and I changed it to play"
+      },
+      {
+        "t": 19,
+        "section": "Verse 1",
+        "text": "How I like, rearranged it to my own domain"
+      },
+      {
+        "t": 22,
+        "section": "Verse 1",
+        "text": "Yeah, I got what it takes, made lotsa mistakes"
+      },
+      {
+        "t": 25,
+        "section": "Verse 1",
+        "text": "Takin' shots, skippin' breaks, feelin' lost, feelin' great"
+      },
+      {
+        "t": 28,
+        "section": "Verse 1",
+        "text": "Poppin' off, singin' straight, never stopped, never changed"
+      },
+      {
+        "t": 30,
+        "section": "Verse 1",
+        "text": "All the squad here to play and I've got somethin' to say"
+      },
+      {
+        "t": 33,
         "section": "Chorus",
-        "text": "Riding wild along the thunder road"
+        "text": "I work hard each and every day, I get lost in the words I say"
       },
       {
-        "t": 9,
+        "t": 38,
         "section": "Chorus",
-        "text": "Turn it loud and watch the night explode"
+        "text": "I don't push pause, no, I push play, I won't stop 'til I make a change"
       },
       {
-        "t": 12,
-        "section": "Outro",
-        "text": "Full speed ahead, never looking back"
+        "t": 44,
+        "section": "Chorus",
+        "text": "I withdraw on the things I make, I turn flaws into flawless traits"
+      },
+      {
+        "t": 49,
+        "section": "Chorus",
+        "text": "I build tall, never cappin' space, I won't stop 'til I hear 'em say"
+      },
+      {
+        "t": 55,
+        "section": "Drop",
+        "text": "Oh, oh, la-dah-la-dah-dah-dah-dah"
+      },
+      {
+        "t": 77,
+        "section": "Verse 2",
+        "text": "6AM and I'm up again, I got tired eyes, need a cup of blend"
+      },
+      {
+        "t": 82,
+        "section": "Verse 2",
+        "text": "That's right, in the AM, that's my only friend, sun comin' up on the horizon"
+      },
+      {
+        "t": 87,
+        "section": "Verse 2",
+        "text": "Lose track of time, move fast and climb, a new class divine, true passion shines"
+      },
+      {
+        "t": 93,
+        "section": "Verse 2",
+        "text": "Through passin' time, choose stackin' dimes, you snooze half the time while I move passin' by"
+      },
+      {
+        "t": 99,
+        "section": "Chorus",
+        "text": "I work hard each and every day, I get lost in the words I say"
+      },
+      {
+        "t": 104,
+        "section": "Chorus",
+        "text": "I don't push pause, no, I push play, I won't stop 'til I make a change"
+      },
+      {
+        "t": 110,
+        "section": "Chorus",
+        "text": "I turn flaws into flawless traits, build tall, never cappin' space"
+      },
+      {
+        "t": 116,
+        "section": "Chorus",
+        "text": "I won't stop 'til I hear 'em say"
+      },
+      {
+        "t": 120,
+        "section": "Drop",
+        "text": "Oh, oh, la-dah-la-dah-dah-dah-dah"
       }
     ],
     "14": [
       {
-        "t": 0,
-        "section": "Verse",
-        "text": "Folded dreams across a painted sky"
+        "t": 6,
+        "section": "Intro",
+        "text": "You can try to play, but you're never gonna beat me"
       },
       {
-        "t": 2,
-        "section": "Verse",
-        "text": "Catch the wind and watch the moments fly"
+        "t": 9,
+        "section": "Intro",
+        "text": "Look the other way, what I'm doin' ain't easy"
       },
       {
-        "t": 5,
+        "t": 12,
+        "section": "Intro",
+        "text": "Bloody hands stained from the people who deceive me"
+      },
+      {
+        "t": 15,
+        "section": "Intro",
+        "text": "Muddy hands break through the chains, go free me"
+      },
+      {
+        "t": 18,
+        "section": "Verse 1",
+        "text": "Lookin' for change, lookin' for pain, pullin' a mob, pushin' a train"
+      },
+      {
+        "t": 23,
+        "section": "Verse 1",
+        "text": "I'll never stop, stick to a lane, pick up the pieces and go rearrange"
+      },
+      {
+        "t": 26,
+        "section": "Verse 1",
+        "text": "I'll be the best above all the rest, put me to the test, expect nothin' less"
+      },
+      {
+        "t": 30,
+        "section": "Verse 1",
+        "text": "You're Checkers, I'm Chess, what's happenin' next?"
+      },
+      {
+        "t": 32,
+        "section": "Verse 1",
+        "text": "Got the venom, a tangible weapon, no comin' in second, this life is a lesson"
+      },
+      {
+        "t": 36,
+        "section": "Verse 1",
+        "text": "New engine from pain, that's a blessin', bold and obsession, all in his possession"
+      },
+      {
+        "t": 40,
+        "section": "Verse 1",
+        "text": "Leave an impression and take your redemption, your mind is a weapon"
+      },
+      {
+        "t": 43,
+        "section": "Verse 1",
+        "text": "Eleven eleven, it's time for progression"
+      },
+      {
+        "t": 48,
         "section": "Chorus",
-        "text": "We send our paper planes above the town"
+        "text": "You can try to play, but you're never gonna beat me"
       },
       {
-        "t": 8,
+        "t": 53,
         "section": "Chorus",
-        "text": "Soaring high, we're never coming down"
+        "text": "Muddy hands break through the chains, go free me"
       },
       {
-        "t": 10,
-        "section": "Outro",
-        "text": "Bright horizons waiting everywhere"
+        "t": 60,
+        "section": "Chorus",
+        "text": "People like sheep move feet, herded easy, better stand tall, ready for a fight"
+      },
+      {
+        "t": 67,
+        "section": "Chorus",
+        "text": "And when they try the chains, you can say, \"No, free me\""
+      },
+      {
+        "t": 70,
+        "section": "Verse 2",
+        "text": "So he's been lookin' for somebody who could save him"
+      },
+      {
+        "t": 73,
+        "section": "Verse 2",
+        "text": "Instead of searchin' inside for what they gave him"
+      },
+      {
+        "t": 76,
+        "section": "Verse 2",
+        "text": "A strong will, strong mind causes mayhem, we can change the world, rearrange them"
+      },
+      {
+        "t": 82,
+        "section": "Verse 2",
+        "text": "Stayin' on pace, runnin' the race, life is a chase, I wanna be first"
+      },
+      {
+        "t": 86,
+        "section": "Verse 2",
+        "text": "Work 'til it hurts, high ambitions and the right mind take you so far"
+      },
+      {
+        "t": 95,
+        "section": "Verse 2",
+        "text": "Take off, break off from the weak minds, you can change lives"
+      },
+      {
+        "t": 100,
+        "section": "Verse 2",
+        "text": "You got one shot, you got one life, better pop off, what do you like?"
+      },
+      {
+        "t": 105,
+        "section": "Verse 2",
+        "text": "Make a dream job, no nine-to-five, no mean boss, just my life and free thoughts"
+      },
+      {
+        "t": 113,
+        "section": "Chorus",
+        "text": "You can try to play, but you're never gonna beat me"
+      },
+      {
+        "t": 119,
+        "section": "Chorus",
+        "text": "Muddy hands break through the chains, go free me"
+      },
+      {
+        "t": 127,
+        "section": "Chorus",
+        "text": "Better stand tall, ready for a fight, believe me"
+      },
+      {
+        "t": 131,
+        "section": "Chorus",
+        "text": "And when they try the chains, you can say, \"No, free me\""
       }
     ],
     "15": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Sinking softly where the currents sleep"
+        "section": "Intro",
+        "text": "[Instrumental] Drop by Anno Domini Beats (Hip-Hop)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Hidden wonders in the quiet deep"
+        "t": 16,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Lost inside the endless deep blue sea"
+        "t": 116,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Peaceful silence sets the spirit free"
+        "t": 128,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 11,
+        "t": 168,
         "section": "Outro",
-        "text": "Stillness shimmering below the waves"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "16": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "First pale ribbon of the morning sun"
+        "section": "Intro",
+        "text": "[Instrumental] Animal Beast by SefChol (Hip-Hop)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Coffee brewing and the day's begun"
+        "t": 40,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 7,
-        "section": "Chorus",
-        "text": "Walking easy down on Sunrise Avenue"
+        "t": 104,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Every step feels brand new with you"
+        "t": 116,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 13,
+        "t": 168,
         "section": "Outro",
-        "text": "Golden skies welcoming the day"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "17": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Tires smoking on the Tokyo highway curve"
+        "section": "Intro",
+        "text": "[Instrumental] Love Aside by Patrick Patrikios (R&B)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Eight-oh-eight shaking every steel reserve"
+        "t": 20,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Tokyo driftin' under crimson neon rain"
+        "t": 60,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Cowbell ringing louder through the midnight lane"
+        "t": 72,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 159,
         "section": "Outro",
-        "text": "Sideways sliding till the redline screams"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "18": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Shadows creeping from the basement tape"
+        "section": "Intro",
+        "text": "[Instrumental] Blue Dream by Cheel (R&B)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Heavy bassline with no way to escape"
+        "t": 24,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Nightmare cowbell striking hard and cold"
+        "t": 52,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Memphis spirits in the stereo unfold"
+        "t": 64,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 152,
         "section": "Outro",
-        "text": "Turn the distortion till the speakers blow"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "19": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Kick drum bouncing through the midnight street"
+        "section": "Intro",
+        "text": "[Instrumental] Stars by JVNA (Pop)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Automotivo rhythm shaking concrete"
+        "t": 24,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Montagem velocity, faster every bar"
+        "t": 64,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Brazilian phonk echoing inside the car"
+        "t": 76,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 111,
         "section": "Outro",
-        "text": "No brake pedal when the drop hits hard"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "20": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Headlights vanish in the mountain fog"
+        "section": "Intro",
+        "text": "[Instrumental] Demon by JVNA (Dance)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Dark cowbell ticking like a racing clock"
+        "t": 4,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Shadow racer flying past the yellow line"
+        "t": 56,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Twin-turbo howling in the dead of night"
+        "t": 68,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 144,
         "section": "Outro",
-        "text": "Ghost in the mirror as the dawn arrives"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "21": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Subwoofers rattling the block tonight"
+        "section": "Intro",
+        "text": "[Instrumental] Just Dance by Patrick Patrikios (Dance)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Strobe and laser cutting through the hype"
+        "t": 48,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Baile underground, feel the floor collide"
+        "t": 80,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Syncopated rhythm got the crowd alive"
+        "t": 92,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 13,
+        "t": 146,
         "section": "Outro",
-        "text": "Bassline heavy till the sun comes up"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "22": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Dusty cassette rolling back to ninety-nine"
+        "section": "Intro",
+        "text": "[Instrumental] Hyperspeed by Eveningland (Electronic)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Purple clouds drifting through a quiet mind"
+        "t": 24,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 7,
-        "section": "Chorus",
-        "text": "Memphis tape spinning slow and deep"
+        "t": 40,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Warm Rhodes echoing while the city sleeps"
+        "t": 52,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 13,
+        "t": 96,
         "section": "Outro",
-        "text": "Low-pass shadows fading in the night"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "23": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Boost gauge climbing past the warning zone"
+        "section": "Intro",
+        "text": "[Instrumental] Summer of 1984 by RKVC (Synthwave)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Eight-oh-eight shaking right down to the bone"
+        "t": 24,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Turbo overdrive, lock into the speed"
+        "t": 92,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Aggressive cowbell is the only fuel we need"
+        "t": 104,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 137,
         "section": "Outro",
-        "text": "Full throttle tearing down the asphalt strip"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "24": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Hairpin corners lit in cyan glow"
+        "section": "Intro",
+        "text": "[Instrumental] Lofi Study by FASSounds (Chill)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Mountain pass echoing the bass below"
+        "t": 8,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Neon touge runner never slows it down"
+        "t": 68,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Drifting cleanly high above the sleeping town"
+        "t": 80,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 135,
         "section": "Outro",
-        "text": "Spark trails dancing on the midnight ridge"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "25": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Rooftop speakers shaking up the hills"
+        "section": "Intro",
+        "text": "[Instrumental] Storm Clouds by Purrple Cat (Chill)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Sharp agogo cutting through the chill"
+        "t": 20,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Favela pulse beating loud across the sky"
+        "t": 76,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Hands in the air, watch the tempo fly"
+        "t": 88,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 144,
         "section": "Outro",
-        "text": "Energy rising from the street below"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "26": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Raindrops tapping on the tinted glass"
+        "section": "Intro",
+        "text": "[Instrumental] Spirit Blossom by Roman Belov (Chill)"
       },
       {
-        "t": 4,
-        "section": "Verse",
-        "text": "Streetlights blurring as the hours pass"
+        "t": 12,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 8,
-        "section": "Chorus",
-        "text": "Midnight rain phonk cooling down the flame"
+        "t": 36,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 11,
-        "section": "Chorus",
-        "text": "Floating through the static calling out your name"
+        "t": 48,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 14,
+        "t": 96,
         "section": "Outro",
-        "text": "Sub bass humming softly till the storm moves on"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "27": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Red eyes glowing in the rearview glass"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "No hesitation when we hit the gas"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Demon mode activated on the track"
-      },
-      {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Crushing every limit, never stepping back"
+        "section": "Intro",
+        "text": "[Instrumental] Bar Brawl by Bryan Teoh (Indie)"
       },
       {
         "t": 12,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
+      },
+      {
+        "t": 60,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
+      },
+      {
+        "t": 72,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
+      },
+      {
+        "t": 111,
         "section": "Outro",
-        "text": "Heavy static roaring till the end"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "28": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Carbon splitter kissing every curb"
+        "section": "Intro",
+        "text": "[Instrumental] Celebration by Alexander Nakarada (Indie)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Midnight silence ready to disturb"
+        "t": 8,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Apex runner chasing down the crown"
+        "t": 60,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Fastest cowbell rhythm in the underground"
+        "t": 72,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 12,
+        "t": 131,
         "section": "Outro",
-        "text": "Checkered flag waving in the neon haze"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "29": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Eyes lock steady across the crowded floor"
+        "section": "Intro",
+        "text": "[Instrumental] Sunset Riddim by Konrad OldMoney (World)"
       },
       {
-        "t": 3,
-        "section": "Verse",
-        "text": "Got that rhythm leaving everybody wanting more"
+        "t": 36,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 6,
-        "section": "Chorus",
-        "text": "No mercy tonight, dance until the dawn"
+        "t": 52,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Feel the tropical beat pull us right along"
+        "t": 64,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 11,
+        "t": 81,
         "section": "Outro",
-        "text": "No lie, this moment belongs to us"
+        "text": "[Outro] Closing resolution & fade"
       }
     ],
     "30": [
       {
         "t": 0,
-        "section": "Verse",
-        "text": "Two AM phone buzzing on the nightstand"
+        "section": "Intro",
+        "text": "[Instrumental] Black Knight by Rafael Krux (Ambient)"
       },
       {
-        "t": 4,
-        "section": "Verse",
-        "text": "Velvet shadows falling cross the room"
+        "t": 68,
+        "section": "Main Groove",
+        "text": "[Full Groove] Main rhythm & instrumentation enters"
       },
       {
-        "t": 8,
-        "section": "Chorus",
-        "text": "Afterhours call, whisper on the line"
+        "t": 88,
+        "section": "Bridge",
+        "text": "[Mid-Track Bridge] Dynamic shift / breakdown section"
       },
       {
-        "t": 11,
-        "section": "Chorus",
-        "text": "All the city fading when your voice meets mine"
+        "t": 100,
+        "section": "Final Section",
+        "text": "[Climax] Full arrangement returns"
       },
       {
-        "t": 14,
+        "t": 130,
         "section": "Outro",
-        "text": "Slow R&B playing till the morning light"
-      }
-    ],
-    "31": [
-      {
-        "t": 0,
-        "section": "Verse",
-        "text": "Started from the bottom with a melody and pen"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Now the whole arena singing every word again"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Crown and gold, we built it brick by brick"
-      },
-      {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Every bass drop hitting heavy and slick"
-      },
-      {
-        "t": 13,
-        "section": "Outro",
-        "text": "Standing tall beneath the spotlight shine"
-      }
-    ],
-    "32": [
-      {
-        "t": 0,
-        "section": "Verse",
-        "text": "Mirrorball spinning diamonds on the wall"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Every heartbeat answering the disco call"
-      },
-      {
-        "t": 7,
-        "section": "Chorus",
-        "text": "Caught in starlight fever, shining so bright"
-      },
-      {
-        "t": 11,
-        "section": "Chorus",
-        "text": "Nothing gonna stop us moving tonight"
-      },
-      {
-        "t": 14,
-        "section": "Outro",
-        "text": "Dancing on clouds until the stars fade out"
-      }
-    ],
-    "33": [
-      {
-        "t": 0,
-        "section": "Verse",
-        "text": "Cold streets glistening under London rain"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Sliding basslines echoing down the lane"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Keep your head high when the nights grow long"
-      },
-      {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Turning every struggle into power in a song"
-      },
-      {
-        "t": 12,
-        "section": "Outro",
-        "text": "Footsteps steady through the midnight mist"
-      }
-    ],
-    "34": [
-      {
-        "t": 0,
-        "section": "Verse",
-        "text": "Sparks jump fast when our shadows meet"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Hundred twenty-six beats underneath our feet"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Electric love running through every wire"
-      },
-      {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Turning up the voltage, taking us higher"
-      },
-      {
-        "t": 13,
-        "section": "Outro",
-        "text": "Glowing together in the festival light"
-      }
-    ],
-    "35": [
-      {
-        "t": 0,
-        "section": "Verse",
-        "text": "Paper tickets tucked inside my faded coat"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Acoustic chords ringing out a hopeful note"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "Even with a broken halo we still shine"
-      },
-      {
-        "t": 9,
-        "section": "Chorus",
-        "text": "Learning how to leave the heavy days behind"
-      },
-      {
-        "t": 12,
-        "section": "Outro",
-        "text": "Tomorrow waits beyond the silver sky"
-      }
-    ],
-    "36": [
-      {
-        "t": 0,
-        "section": "Verse",
-        "text": "Pack our bags and chase the horizon line"
-      },
-      {
-        "t": 3,
-        "section": "Verse",
-        "text": "Leaving every worry and doubt behind"
-      },
-      {
-        "t": 6,
-        "section": "Chorus",
-        "text": "We are runaway lights burning through the dark"
-      },
-      {
-        "t": 10,
-        "section": "Chorus",
-        "text": "Every open highway starts with just one spark"
-      },
-      {
-        "t": 13,
-        "section": "Outro",
-        "text": "Wide awake and chasing down the sun"
+        "text": "[Outro] Closing resolution & fade"
       }
     ]
   };
@@ -1580,6 +2047,7 @@
   function getVisible() {
     var list = TRACKS.filter(function (t) {
       if (state.genre === "🔥 All Phonk") { if (t.genre.indexOf("Phonk") === -1) return false; }
+      else if (state.genre === "🎤 Vocals") { if (!t.vocals) return false; }
       else if (state.genre !== "All" && t.genre !== state.genre) return false;
       if (state.favOnly && !state.favorites.has(t.id)) return false;
       if (state.search) {
@@ -1654,7 +2122,7 @@
 
   /* ================= RENDER ================= */
   function renderGenres() {
-    var genres = ["All", "🔥 All Phonk"].concat(TRACKS.map(function (t) { return t.genre; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort());
+    var genres = ["All", "🔥 All Phonk", "🎤 Vocals"].concat(TRACKS.map(function (t) { return t.genre; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort());
     var row = $("genreRow");
     row.innerHTML = genres.map(function (g) {
       return '<button class="genre-chip' + (g === state.genre ? " active" : "") + '" data-genre="' + esc(g) + '">' + esc(g) + "</button>";
@@ -1695,7 +2163,7 @@
           '<div class="track-info">' +
             '<div class="track-title">' + esc(t.title) + '</div>' +
             '<div class="track-artist">' + esc(t.artist) + '</div>' +
-            '<div class="track-meta"><span>⏱ ' + fmtTime(t.duration) + '</span><span>• ' + fmtBytes(t.size) + '</span><span>• MP3</span></div>' +
+            '<div class="track-meta"><span>⏱ ' + fmtTime(t.duration) + '</span><span>• ' + fmtBytes(t.size) + '</span><span>• MP3</span>' + (t.vocals ? '<span class="vocal-pill">🎤 Vocals</span>' : '') + '</div>' +
           '</div>' +
           '<div class="track-actions">' +
             '<button class="action-btn action-play" data-action="play">' + (isPlaying ? "⏸ Pause" : "▶ Play") + '</button>' +
@@ -1952,7 +2420,9 @@
     dlAbort = new AbortController();
     var signal = dlAbort.signal;
 
-    fetch(apiEndpoint, { signal: signal })
+    var estBytes = tracks.reduce(function (s, t) { return s + (t.size || 0); }, 0);
+    var useDirectBrowserZip = (location.hostname.indexOf("vercel") !== -1 && estBytes > 3.8 * 1024 * 1024);
+    (useDirectBrowserZip ? Promise.reject(new Error("use_browser_zip")) : fetch(apiEndpoint, { signal: signal }))
       .then(function (r) {
         if (!r.ok) throw new Error("server zip failed");
         var total = parseInt(r.headers.get("Content-Length") || "0", 10);
@@ -2140,7 +2610,7 @@
     state.lyricsTrackId = id;
     var lines = LYRICS[id] || [];
     $("lyricsCover").src = t.cover;
-    $("lyricsGenre").textContent = t.genre;
+    $("lyricsGenre").textContent = t.genre + (t.vocals ? " • Synced Lyrics" : " • Beat Map");
     $("lyricsTitle").textContent = t.title;
     $("lyricsArtist").textContent = t.artist + " • " + fmtTime(t.duration);
 

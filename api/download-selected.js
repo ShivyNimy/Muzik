@@ -13,6 +13,11 @@ module.exports = async (req, res) => {
     res.statusCode = 400;
     return res.json({ error: "No valid track IDs provided" });
   }
+  const estimatedBytes = selected.reduce((sum, t) => sum + (t.size || 0), 0);
+  if (process.env.VERCEL && estimatedBytes > 4 * 1024 * 1024) {
+    res.statusCode = 413;
+    return res.json({ error: "Selected ZIP exceeds Vercel 4.5 MB response limit", useBrowserZip: true, estimatedBytes });
+  }
   try {
     const folder = "muzik-selected-music";
     const files = [

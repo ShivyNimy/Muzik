@@ -1,4 +1,4 @@
-/* Vercel serverless: GET /api/lyrics?id=1 — return synced & plain lyrics for a track */
+/* Vercel serverless: GET /api/lyrics?id=1 — synced lyrics or instrumental timeline */
 const { TRACKS } = require("../lib/tracks");
 const { LYRICS, formatLyricsTxt, formatLyricsLrc } = require("../lib/lyrics");
 
@@ -12,13 +12,15 @@ module.exports = (req, res) => {
   }
   const lines = LYRICS[track.id] || [];
   res.setHeader("Content-Type", "application/json; charset=utf-8");
-  res.end(JSON.stringify({
+  res.setHeader("Cache-Control", "public, max-age=3600");
+  res.json({
     id: track.id,
     title: track.title,
     artist: track.artist,
     genre: track.genre,
+    vocals: Boolean(track.vocals),
     lines,
     text: formatLyricsTxt(track, lines),
     lrc: formatLyricsLrc(track, lines)
-  }));
+  });
 };

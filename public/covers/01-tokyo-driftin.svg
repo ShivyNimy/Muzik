@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff1e56"/>
+      <stop offset="100%" stop-color="#7928ca"/>
+    </linearGradient>
+    <radialGradient id="rg1" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ff1e56" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0d021f" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="#0d021f"/>
+  <rect width="400" height="400" rx="28" fill="url(#rg1)"/>
+  
+        <circle cx="200" cy="170" r="108" fill="none" stroke="#ff1e56" stroke-width="3" opacity="0.5"/>
+        <circle cx="200" cy="170" r="76" fill="none" stroke="#7928ca" stroke-width="6" stroke-dasharray="18 10" opacity="0.75"/>
+        <polygon points="175,130 242,170 175,210" fill="url(#g1)" opacity="0.9"/>
+        <rect x="44" y="238" width="14" height="35" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="70" y="207" width="14" height="66" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="96" y="246" width="14" height="27" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="122" y="215" width="14" height="58" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="148" y="254" width="14" height="19" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="174" y="223" width="14" height="50" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="200" y="192" width="14" height="81" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="226" y="231" width="14" height="42" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="252" y="200" width="14" height="73" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="278" y="239" width="14" height="34" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="304" y="208" width="14" height="65" rx="4" fill="url(#g1)" opacity="0.88"/><rect x="330" y="247" width="14" height="26" rx="4" fill="url(#g1)" opacity="0.88"/>
+        
+  <rect x="24" y="24" width="150" height="30" rx="15" fill="#000000" fill-opacity="0.52" stroke="#ff1e56" stroke-opacity="0.55"/>
+  <text x="99" y="44" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#ffffff">DRIFT PHONK</text>
+  <text x="28" y="336" font-family="system-ui,-apple-system,sans-serif" font-size="25" font-weight="800" fill="#ffffff">Tokyo Driftin&apos;</text>
+  <text x="28" y="366" font-family="system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#cbd5e1">KAZE</text>
+</svg>
