@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muzik — All Music, Free Downloads</title>
+<meta name="description" content="Muzik — Browse all music, play instantly, and download any song or the entire library as a ZIP." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<audio id="audio" preload="metadata"></audio>
+
+<!-- ===== TOP NAV ===== -->
+<header class="nav" id="topNav">
+  <div class="nav-inner">
+    <a class="logo" href="#top" aria-label="Muzik home">
+      <span class="logo-mark">🎵</span>
+      <span class="logo-text">Muzik</span>
+      <span class="logo-badge">FREE</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#library" class="nav-link active" data-nav="library">Library</a>
+      <a href="#library" class="nav-link" data-nav="genres">Genres</a>
+      <a href="#library" class="nav-link" data-nav="favorites">Favorites <span class="fav-count" id="favCount">0</span></a>
+      <a href="#about" class="nav-link" data-nav="about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="nav-search">
+        <span class="nav-search-icon">🔍</span>
+        <input id="navSearch" type="search" placeholder="Search songs, artists…" autocomplete="off" />
+      </div>
+      <button class="btn btn-download-all" id="navDownloadAll" title="Download all 16 songs as one ZIP">
+        <span class="btn-icon">⬇️</span><span class="btn-label">Download All</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#library">Library</a>
+    <a href="#library">Genres</a>
+    <a href="#library">Favorites</a>
+    <a href="#about">About</a>
+    <button class="btn btn-download-all" id="mobileDownloadAll">⬇️ Download All Music (ZIP)</button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="hero-eyebrow"><span class="pulse-dot"></span> 16 tracks • MP3 • Free forever</div>
+      <h1>All music.<br /><span class="grad">One click away.</span></h1>
+      <p class="hero-sub">Browse the full library, play any song instantly, download the tracks you want — or grab <strong>everything at once</strong> as a single ZIP file.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary btn-lg" id="heroPlayAll">▶ Play All</button>
+        <button class="btn btn-download-all btn-lg" id="heroDownloadAll">⬇️ Download All Music</button>
+        <a class="btn btn-ghost btn-lg" href="#library">Browse Library ↓</a>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat"><span class="stat-num" id="statTracks">16</span><span class="stat-label">Tracks</span></div>
+        <div class="stat"><span class="stat-num" id="statDuration">—</span><span class="stat-label">Total length</span></div>
+        <div class="stat"><span class="stat-num" id="statGenres">—</span><span class="stat-label">Genres</span></div>
+        <div class="stat"><span class="stat-num">MP3</span><span class="stat-label">High quality</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-card-stack">
+        <div class="hero-card hc-1"><img src="https://picsum.photos/seed/muzik-hero1/400/400" alt="" loading="lazy" /><span>Neon Horizons</span></div>
+        <div class="hero-card hc-2"><img src="https://picsum.photos/seed/muzik-hero2/400/400" alt="" loading="lazy" /><span>Midnight Drive</span></div>
+        <div class="hero-card hc-3"><img src="https://picsum.photos/seed/muzik-hero3/400/400" alt="" loading="lazy" /><span>Golden Hour</span></div>
+        <div class="hero-card hc-4"><img src="https://picsum.photos/seed/muzik-hero4/400/400" alt="" loading="lazy" /><span>Pulse</span></div>
+      </div>
+      <div class="hero-now" id="heroNow">
+        <span class="eq"><i></i><i></i><i></i><i></i></span>
+        <div><strong id="heroNowTitle">Ready to play</strong><small id="heroNowSub">Pick any track below</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIBRARY ===== -->
+<main class="library" id="library">
+  <div class="library-head">
+    <div>
+      <h2>Music Library</h2>
+      <p id="resultInfo">Showing all tracks</p>
+    </div>
+    <div class="library-head-actions">
+      <button class="btn btn-secondary" id="toolbarPlayAll">▶ Play All</button>
+      <button class="btn btn-download-all" id="toolbarDownloadAll">⬇️ Download All (ZIP)</button>
+    </div>
+  </div>
+
+  <!-- Toolbar -->
+  <div class="toolbar" id="toolbar">
+    <div class="toolbar-row">
+      <div class="search-box">
+        <span>🔍</span>
+        <input id="searchInput" type="search" placeholder="Search by title or artist…" autocomplete="off" />
+        <button class="clear-btn" id="clearSearch" title="Clear search" hidden>✕</button>
+      </div>
+      <div class="toolbar-controls">
+        <label class="sort-label">Sort
+          <select id="sortSelect">
+            <option value="default">Default order</option>
+            <option value="title">Title A–Z</option>
+            <option value="artist">Artist A–Z</option>
+            <option value="duration-desc">Longest first</option>
+            <option value="duration-asc">Shortest first</option>
+          </select>
+        </label>
+        <div class="view-toggle" role="group" aria-label="View mode">
+          <button id="gridViewBtn" class="active" title="Grid view">▦ Grid</button>
+          <button id="listViewBtn" title="List view">☰ List</button>
+        </div>
+        <label class="fav-toggle"><input type="checkbox" id="favOnly" /> ♥ Favorites only</label>
+      </div>
+    </div>
+    <div class="genre-row" id="genreRow" role="tablist" aria-label="Filter by genre"></div>
+  </div>
+
+  <!-- Grid / List -->
+  <div class="track-grid" id="trackGrid"></div>
+  <div class="empty-state" id="emptyState" hidden>
+    <div class="empty-icon">🎧</div>
+    <h3>No songs found</h3>
+    <p>Try a different search or genre.</p>
+    <button class="btn btn-secondary" id="resetFilters">Reset filters</button>
+  </div>
+
+  <!-- Download-all banner -->
+  <section class="download-banner" id="downloadBanner">
+    <div class="db-icon">📦</div>
+    <div class="db-copy">
+      <h3>Want everything? Get the full library in one ZIP.</h3>
+      <p>All 16 MP3 tracks, neatly packed with a playlist file. One click — no sign-up, no limits.</p>
+    </div>
+    <button class="btn btn-download-all btn-lg" id="bannerDownloadAll">⬇️ Download All Music (.zip)</button>
+  </section>
+</main>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <h2>About Muzik</h2>
+  <div class="about-grid">
+    <div class="about-card"><div class="about-icon">🎵</div><h3>Play instantly</h3><p>Stream any track right in your browser with a full player — shuffle, repeat, queue and volume included.</p></div>
+    <div class="about-card"><div class="about-icon">⬇️</div><h3>Download what you want</h3><p>Every song has its own download button. Save MP3s one by one, exactly when you need them.</p></div>
+    <div class="about-card"><div class="about-icon">📦</div><h3>Or download everything</h3><p>The “Download All” button packs the entire library into a single ZIP file with a playlist.</p></div>
+  </div>
+  <p class="about-note">Music provided for demo listening via SoundHelix sample tracks. Covers via Picsum.</p>
+</section>
+
+<footer class="footer">
+  <p>🎵 <strong>Muzik</strong> — All music, free downloads. Built with ♥</p>
+  <p class="footer-small" id="footerInfo">16 tracks • MP3 • No sign-up needed</p>
+</footer>
+
+<!-- ===== PLAYER BAR ===== -->
+<div class="player" id="player">
+  <div class="player-inner">
+    <div class="player-track">
+      <img id="playerCover" src="https://picsum.photos/seed/muzik-hero1/100/100" alt="Current track cover" />
+      <div class="player-meta">
+        <strong id="playerTitle">No track selected</strong>
+        <small id="playerArtist">Press play on any song</small>
+      </div>
+      <button class="icon-btn fav-btn" id="playerFav" title="Add to favorites">♡</button>
+    </div>
+    <div class="player-controls">
+      <div class="controls-row">
+        <button class="icon-btn" id="shuffleBtn" title="Shuffle">🔀</button>
+        <button class="icon-btn" id="prevBtn" title="Previous">⏮</button>
+        <button class="play-btn" id="playBtn" title="Play / Pause (Space)">▶</button>
+        <button class="icon-btn" id="nextBtn" title="Next">⏭</button>
+        <button class="icon-btn" id="repeatBtn" title="Repeat">🔁</button>
+      </div>
+      <div class="progress-row">
+        <span id="currentTime">0:00</span>
+        <input type="range" id="progress" min="0" max="1000" value="0" aria-label="Seek" />
+        <span id="duration">0:00</span>
+      </div>
+    </div>
+    <div class="player-side">
+      <button class="icon-btn" id="playerDownload" title="Download current track">⬇️</button>
+      <button class="icon-btn" id="queueBtn" title="Up next">☰</button>
+      <span class="vol-icon">🔊</span>
+      <input type="range" id="volume" min="0" max="100" value="80" aria-label="Volume" />
+    </div>
+  </div>
+</div>
+
+<!-- ===== QUEUE PANEL ===== -->
+<aside class="queue-panel" id="queuePanel" aria-hidden="true">
+  <div class="queue-head"><h3>Up Next</h3><button class="icon-btn" id="queueClose">✕</button></div>
+  <div class="queue-list" id="queueList"></div>
+</aside>
+<div class="overlay" id="overlay"></div>
+
+<!-- ===== DOWNLOAD ALL MODAL ===== -->
+<div class="modal" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="dlTitle" hidden>
+  <div class="modal-card">
+    <div class="modal-icon">📦</div>
+    <h3 id="dlTitle">Downloading all music…</h3>
+    <p class="modal-sub" id="dlSub">Preparing your ZIP file with all 16 tracks.</p>
+    <div class="progress-track"><div class="progress-fill" id="dlProgress"></div></div>
+    <p class="dl-percent" id="dlPercent">0%</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="dlCancel">Cancel</button>
+      <button class="btn btn-primary" id="dlDone" hidden>Done ✓</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
