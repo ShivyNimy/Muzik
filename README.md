@@ -6,7 +6,7 @@ A music library website where **all music is available in one place**: browse th
 
 ## ✨ Features
 
-- 🎧 **Full library** — 16 original stereo MP3 tracks across 10 genres (Electronic, Synthwave, Chill, Indie, Dance, Ambient, Rock, Pop, Hip-Hop, World, R&B) with bespoke SVG album art
+- 🎧 **Full library** — 36 original stereo MP3 tracks across 15 genres (Drift Phonk, Aggressive Phonk, Brazilian Phonk, Chill Phonk, Pop, Hip-Hop, R&B, Dance, Indie, Rock, Electronic, Synthwave, Chill, Ambient, World) with bespoke SVG album art and a one-click **🔥 All Phonk** filter
 - ▶️ **Built-in player & synced lyrics** — play/pause, next/prev, shuffle, repeat, HTTP Range seek/scrubbing, volume, queue (“Up Next”), live Web Audio frequency visualizer, and interactive synced lyrics drawer (click any line to seek, copy, or download `.txt` / `.lrc`)
 - ⬇️ **Download any song** — every track card, queue row, and the player bar has a one-click **⬇️ MP3** download button
 - ☑️ **Select & download what you want** — check multiple songs and download them together as `muzik-selected-music.zip` (with `.txt` & `.m3u` playlists + `lyrics/`)
@@ -48,8 +48,8 @@ public/
   index.html    — page markup
   styles.css    — styling (dark theme, responsive, selection bar, lyrics drawer, player)
   app.js        — library, multi-select, player, lyrics, visualizer & browser ZIP fallback
-  tracks/       — 16 stereo MP3 music files
-  covers/       — 16 SVG album covers
+  tracks/       — 36 stereo MP3 music files
+  covers/       — 36 SVG album covers
 server.js       — local Node server (HTTP Range streaming + download & lyrics APIs)
 api/            — Vercel serverless functions (tracks, lyrics, download, download-selected, download-all)
 lib/            — shared track catalog, lyrics, & ZIP builder

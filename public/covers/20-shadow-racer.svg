@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect width="600" height="600" fill="url(#glow)"/>
+  <line x1="0" y1="80" x2="600" y2="20" stroke="#c084fc" stroke-width="2" opacity="0.15"/><line x1="0" y1="118" x2="600" y2="58" stroke="#c084fc" stroke-width="3" opacity="0.27"/><line x1="0" y1="156" x2="600" y2="96" stroke="#c084fc" stroke-width="4" opacity="0.39"/><line x1="0" y1="194" x2="600" y2="134" stroke="#c084fc" stroke-width="2" opacity="0.15"/><line x1="0" y1="232" x2="600" y2="172" stroke="#c084fc" stroke-width="3" opacity="0.27"/><line x1="0" y1="270" x2="600" y2="210" stroke="#c084fc" stroke-width="4" opacity="0.39"/><line x1="0" y1="308" x2="600" y2="248" stroke="#c084fc" stroke-width="2" opacity="0.15"/><line x1="0" y1="346" x2="600" y2="286" stroke="#c084fc" stroke-width="3" opacity="0.27"/><line x1="0" y1="384" x2="600" y2="324" stroke="#c084fc" stroke-width="4" opacity="0.39"/><line x1="0" y1="422" x2="600" y2="362" stroke="#c084fc" stroke-width="2" opacity="0.15"/>
+        <polygon points="300,85 450,245 300,405 150,245" fill="none" stroke="url(#accent)" stroke-width="10"/>
+        <polygon points="300,135 400,245 300,355 200,245" fill="#c084fc" opacity="0.25"/>
+        <circle cx="300" cy="245" r="42" fill="#fff" opacity="0.85"/>
+        
+  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.62"/>
+  <text x="42" y="502" fill="#c084fc" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">DRIFT PHONK</text>
+  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="900">Shadow Racer</text>
+  <text x="42" y="576" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="600">Ghostline</text>
+</svg>

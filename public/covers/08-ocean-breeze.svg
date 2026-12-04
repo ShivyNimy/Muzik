@@ -9,20 +9,15 @@
       <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.4"/>
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#042f2e" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="600" height="600" fill="url(#bg)"/>
   <rect width="600" height="600" fill="url(#glow)"/>
-  
-        <circle cx="300" cy="300" r="190" fill="none" stroke="#2dd4bf" stroke-width="4" opacity="0.5"/>
-        <circle cx="300" cy="300" r="140" fill="#2dd4bf" opacity="0.18"/>
-        <circle cx="300" cy="300" r="78" fill="url(#accent)"/>
-        <path d="M80 430 Q 200 320 300 390 T 520 340" fill="none" stroke="#fff" stroke-width="5" opacity="0.65"/>
-        
-  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.58"/>
+  <circle cx="260" cy="235" r="62" fill="none" stroke="#2dd4bf" stroke-width="3" opacity="0.55"/><circle cx="300" cy="280" r="92" fill="none" stroke="#fff" stroke-width="3" opacity="0.47000000000000003"/><circle cx="340" cy="235" r="122" fill="none" stroke="#2dd4bf" stroke-width="3" opacity="0.39"/><circle cx="260" cy="280" r="152" fill="none" stroke="#fff" stroke-width="3" opacity="0.31000000000000005"/><circle cx="300" cy="235" r="182" fill="none" stroke="#2dd4bf" stroke-width="3" opacity="0.23000000000000004"/><circle cx="300" cy="260" r="44" fill="url(#accent)"/>
+  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.62"/>
   <text x="42" y="502" fill="#2dd4bf" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">POP</text>
-  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="900">Ocean Breeze</text>
+  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="900">Ocean Breeze</text>
   <text x="42" y="576" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="600">Marina Blue</text>
 </svg>

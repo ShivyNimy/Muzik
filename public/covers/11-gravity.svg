@@ -9,15 +9,15 @@
       <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.4"/>
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="600" height="600" fill="url(#bg)"/>
   <rect width="600" height="600" fill="url(#glow)"/>
-  <circle cx="260" cy="250" r="65" fill="none" stroke="#60a5fa" stroke-width="3" opacity="0.55"/><circle cx="300" cy="300" r="97" fill="none" stroke="#fff" stroke-width="3" opacity="0.47000000000000003"/><circle cx="340" cy="250" r="129" fill="none" stroke="#60a5fa" stroke-width="3" opacity="0.39"/><circle cx="260" cy="300" r="161" fill="none" stroke="#fff" stroke-width="3" opacity="0.31000000000000005"/><circle cx="300" cy="250" r="193" fill="none" stroke="#60a5fa" stroke-width="3" opacity="0.23000000000000004"/><circle cx="300" cy="280" r="46" fill="url(#accent)"/>
-  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.58"/>
+  <rect x="110" y="151" width="16" height="254" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="136" y="173" width="16" height="221" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="162" y="230" width="16" height="138" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="188" y="197" width="16" height="186" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="214" y="156" width="16" height="247" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="240" y="157" width="16" height="245" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="266" y="199" width="16" height="183" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="292" y="227" width="16" height="141" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="318" y="172" width="16" height="223" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="344" y="151" width="16" height="254" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="370" y="174" width="16" height="220" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="396" y="231" width="16" height="135" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="422" y="196" width="16" height="188" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="448" y="155" width="16" height="247" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="474" y="157" width="16" height="245" rx="8" fill="url(#accent)" opacity="0.45"/>
+  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.62"/>
   <text x="42" y="502" fill="#60a5fa" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">ELECTRONIC</text>
-  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="900">Gravity</text>
+  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="900">Gravity</text>
   <text x="42" y="576" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="600">Orbit Nine</text>
 </svg>

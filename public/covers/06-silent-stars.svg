@@ -9,20 +9,15 @@
       <stop offset="100%" stop-color="#ffffff"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="40%" r="60%">
-      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.4"/>
+      <stop offset="0%" stop-color="#a5b4fc" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="600" height="600" fill="url(#bg)"/>
   <rect width="600" height="600" fill="url(#glow)"/>
-  
-        <polygon points="300,90 500,420 100,420" fill="none" stroke="url(#accent)" stroke-width="10" opacity="0.85"/>
-        <polygon points="300,150 450,400 150,400" fill="#a5b4fc" opacity="0.22"/>
-        <circle cx="300" cy="270" r="55" fill="#fff" opacity="0.22"/>
-        <line x1="60" y1="360" x2="540" y2="360" stroke="#fff" stroke-width="3" opacity="0.4"/>
-        
-  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.58"/>
+  <rect x="110" y="219" width="16" height="154" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="136" y="207" width="16" height="171" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="162" y="160" width="16" height="240" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="188" y="153" width="16" height="250" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="214" y="190" width="16" height="196" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="240" y="238" width="16" height="125" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="266" y="179" width="16" height="212" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="292" y="151" width="16" height="254" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="318" y="167" width="16" height="230" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="344" y="220" width="16" height="151" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="370" y="206" width="16" height="173" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="396" y="159" width="16" height="241" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="422" y="154" width="16" height="250" rx="8" fill="url(#accent)" opacity="0.45"/><rect x="448" y="191" width="16" height="194" rx="8" fill="url(#accent)" opacity="0.9"/><rect x="474" y="237" width="16" height="127" rx="8" fill="url(#accent)" opacity="0.45"/>
+  <rect x="0" y="450" width="600" height="150" fill="#07070d" fill-opacity="0.62"/>
   <text x="42" y="502" fill="#a5b4fc" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">AMBIENT</text>
-  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="900">Silent Stars</text>
+  <text x="42" y="544" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="900">Silent Stars</text>
   <text x="42" y="576" fill="#cbd5e1" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="600">Celeste</text>
 </svg>
