@@ -1,25 +1,25 @@
-/* Muzik — library, player & downloads */
+/* Muzik — library, multi-select, player, visualizer & ZIP/MP3 downloads */
 (function () {
   "use strict";
 
   /* ================= DATA ================= */
   var TRACKS = [
-    { id: 1,  title: "Neon Horizons",     artist: "Aria Vale",       genre: "Electronic", duration: 372, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",  cover: "https://picsum.photos/seed/muzik1/600/600" },
-    { id: 2,  title: "Midnight Drive",    artist: "KAIRO",           genre: "Synthwave",  duration: 348, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",  cover: "https://picsum.photos/seed/muzik2/600/600" },
-    { id: 3,  title: "Golden Hour",       artist: "Luna Waves",      genre: "Chill",      duration: 365, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",  cover: "https://picsum.photos/seed/muzik3/600/600" },
-    { id: 4,  title: "Echoes in the Rain",artist: "The Wanderers",   genre: "Indie",      duration: 332, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",  cover: "https://picsum.photos/seed/muzik4/600/600" },
-    { id: 5,  title: "Pulse",             artist: "NOVA",            genre: "Dance",      duration: 380, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",  cover: "https://picsum.photos/seed/muzik5/600/600" },
-    { id: 6,  title: "Silent Stars",      artist: "Celeste",         genre: "Ambient",    duration: 315, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",  cover: "https://picsum.photos/seed/muzik6/600/600" },
-    { id: 7,  title: "Fire & Ice",        artist: "Blaze Theory",    genre: "Rock",       duration: 404, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",  cover: "https://picsum.photos/seed/muzik7/600/600" },
-    { id: 8,  title: "Ocean Breeze",      artist: "Marina Blue",     genre: "Pop",        duration: 357, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",  cover: "https://picsum.photos/seed/muzik8/600/600" },
-    { id: 9,  title: "City Lights",       artist: "Metro Soul",      genre: "Hip-Hop",    duration: 368, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",  cover: "https://picsum.photos/seed/muzik9/600/600" },
-    { id: 10, title: "Desert Rose",       artist: "Sahara Nights",   genre: "World",      duration: 341, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3", cover: "https://picsum.photos/seed/muzik10/600/600" },
-    { id: 11, title: "Gravity",           artist: "Orbit Nine",      genre: "Electronic", duration: 393, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3", cover: "https://picsum.photos/seed/muzik11/600/600" },
-    { id: 12, title: "Velvet Sky",        artist: "Aurora Lane",     genre: "R&B",        duration: 326, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3", cover: "https://picsum.photos/seed/muzik12/600/600" },
-    { id: 13, title: "Thunder Road",      artist: "Iron Highway",    genre: "Rock",       duration: 411, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3", cover: "https://picsum.photos/seed/muzik13/600/600" },
-    { id: 14, title: "Paper Planes",      artist: "Skyline Kids",    genre: "Pop",        duration: 319, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3", cover: "https://picsum.photos/seed/muzik14/600/600" },
-    { id: 15, title: "Deep Blue",         artist: "Abyssal",         genre: "Ambient",    duration: 422, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3", cover: "https://picsum.photos/seed/muzik15/600/600" },
-    { id: 16, title: "Sunrise Avenue",    artist: "Morning Club",    genre: "Chill",      duration: 377, url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3", cover: "https://picsum.photos/seed/muzik16/600/600" }
+    { id: 1,  title: "Neon Horizons",      artist: "Aria Vale",     genre: "Electronic", duration: 24, size: 289008, url: "/tracks/01-neon-horizons.mp3",      cover: "/covers/01-neon-horizons.svg" },
+    { id: 2,  title: "Midnight Drive",     artist: "KAIRO",         genre: "Synthwave",  duration: 23, size: 276912, url: "/tracks/02-midnight-drive.mp3",     cover: "/covers/02-midnight-drive.svg" },
+    { id: 3,  title: "Golden Hour",        artist: "Luna Waves",    genre: "Chill",      duration: 23, size: 272160, url: "/tracks/03-golden-hour.mp3",        cover: "/covers/03-golden-hour.svg" },
+    { id: 4,  title: "Echoes in the Rain", artist: "The Wanderers", genre: "Indie",      duration: 25, size: 298080, url: "/tracks/04-echoes-in-the-rain.mp3", cover: "/covers/04-echoes-in-the-rain.svg" },
+    { id: 5,  title: "Pulse",              artist: "NOVA",          genre: "Dance",      duration: 23, size: 280368, url: "/tracks/05-pulse.mp3",              cover: "/covers/05-pulse.svg" },
+    { id: 6,  title: "Silent Stars",       artist: "Celeste",       genre: "Ambient",    duration: 27, size: 321408, url: "/tracks/06-silent-stars.mp3",       cover: "/covers/06-silent-stars.svg" },
+    { id: 7,  title: "Fire & Ice",         artist: "Blaze Theory",  genre: "Rock",       duration: 23, size: 276048, url: "/tracks/07-fire-and-ice.mp3",       cover: "/covers/07-fire-and-ice.svg" },
+    { id: 8,  title: "Ocean Breeze",       artist: "Marina Blue",   genre: "Pop",        duration: 21, size: 258336, url: "/tracks/08-ocean-breeze.mp3",       cover: "/covers/08-ocean-breeze.svg" },
+    { id: 9,  title: "City Lights",        artist: "Metro Soul",    genre: "Hip-Hop",    duration: 22, size: 260496, url: "/tracks/09-city-lights.mp3",        cover: "/covers/09-city-lights.svg" },
+    { id: 10, title: "Desert Rose",        artist: "Sahara Nights", genre: "World",      duration: 24, size: 287280, url: "/tracks/10-desert-rose.mp3",        cover: "/covers/10-desert-rose.svg" },
+    { id: 11, title: "Gravity",            artist: "Orbit Nine",    genre: "Electronic", duration: 25, size: 298080, url: "/tracks/11-gravity.mp3",            cover: "/covers/11-gravity.svg" },
+    { id: 12, title: "Velvet Sky",         artist: "Aurora Lane",   genre: "R&B",        duration: 24, size: 284688, url: "/tracks/12-velvet-sky.mp3",         cover: "/covers/12-velvet-sky.svg" },
+    { id: 13, title: "Thunder Road",       artist: "Iron Highway",  genre: "Rock",       duration: 22, size: 264384, url: "/tracks/13-thunder-road.mp3",       cover: "/covers/13-thunder-road.svg" },
+    { id: 14, title: "Paper Planes",       artist: "Skyline Kids",  genre: "Pop",        duration: 20, size: 246240, url: "/tracks/14-paper-planes.mp3",       cover: "/covers/14-paper-planes.svg" },
+    { id: 15, title: "Deep Blue",          artist: "Abyssal",       genre: "Ambient",    duration: 28, size: 339552, url: "/tracks/15-deep-blue.mp3",          cover: "/covers/15-deep-blue.svg" },
+    { id: 16, title: "Sunrise Avenue",     artist: "Morning Club",  genre: "Chill",      duration: 26, size: 310176, url: "/tracks/16-sunrise-avenue.mp3",     cover: "/covers/16-sunrise-avenue.svg" }
   ];
 
   /* ================= HELPERS ================= */
@@ -30,8 +30,14 @@
     return m + ":" + (s < 10 ? "0" : "") + s;
   }
   function fmtTotal(sec) {
-    var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60);
-    return h > 0 ? h + "h " + m + "m" : m + " min";
+    var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = Math.floor(sec % 60);
+    if (h > 0) return h + "h " + m + "m";
+    return m + "m " + (s < 10 ? "0" : "") + s + "s";
+  }
+  function fmtBytes(bytes) {
+    if (!bytes) return "—";
+    if (bytes < 1048576) return Math.round(bytes / 1024) + " KB";
+    return (bytes / 1048576).toFixed(1) + " MB";
   }
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -39,7 +45,7 @@
     });
   }
   function fileName(track) {
-    return track.artist + " - " + track.title + ".mp3";
+    return (track.artist + " - " + track.title + ".mp3").replace(/[<>:"/\\|?*]/g, "_");
   }
   function saveBlob(blob, filename) {
     var url = URL.createObjectURL(blob);
@@ -47,11 +53,6 @@
     a.href = url; a.download = filename;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
-  }
-  function triggerDirectDownload(url, filename) {
-    var a = document.createElement("a");
-    a.href = url; a.download = filename; a.target = "_blank"; a.rel = "noopener";
-    document.body.appendChild(a); a.click(); a.remove();
   }
 
   var toastTimer = null;
@@ -62,9 +63,84 @@
     toastTimer = setTimeout(function () { el.classList.remove("show"); }, 3200);
   }
 
+  /* ================= PURE-JS ZIP BUILDER (zero CDN deps) ================= */
+  var CRC_TABLE = (function () {
+    var t = new Uint32Array(256);
+    for (var n = 0; n < 256; n++) {
+      var c = n;
+      for (var k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+      t[n] = c >>> 0;
+    }
+    return t;
+  })();
+  function crc32Bytes(u8) {
+    var c = 0xffffffff;
+    for (var i = 0; i < u8.length; i++) c = CRC_TABLE[(c ^ u8[i]) & 0xff] ^ (c >>> 8);
+    return (c ^ 0xffffffff) >>> 0;
+  }
+  function buildBrowserZip(files) {
+    // files: [{ name: string, data: Uint8Array }]
+    var enc = new TextEncoder();
+    var now = new Date();
+    var dosTime = ((now.getHours() & 31) << 11) | ((now.getMinutes() & 63) << 5) | ((Math.floor(now.getSeconds() / 2)) & 31);
+    var dosDate = (((Math.max(1980, now.getFullYear()) - 1980) & 127) << 9) | (((now.getMonth() + 1) & 15) << 5) | (now.getDate() & 31);
+    var localParts = [];
+    var centralParts = [];
+    var offset = 0;
+
+    for (var i = 0; i < files.length; i++) {
+      var f = files[i];
+      var nameBytes = enc.encode(f.name);
+      var crc = crc32Bytes(f.data);
+      var local = new Uint8Array(30);
+      var lv = new DataView(local.buffer);
+      lv.setUint32(0, 0x04034b50, true);
+      lv.setUint16(4, 20, true);
+      lv.setUint16(6, 0x0800, true);
+      lv.setUint16(8, 0, true);
+      lv.setUint16(10, dosTime, true);
+      lv.setUint16(12, dosDate, true);
+      lv.setUint32(14, crc, true);
+      lv.setUint32(18, f.data.length, true);
+      lv.setUint32(22, f.data.length, true);
+      lv.setUint16(26, nameBytes.length, true);
+      lv.setUint16(28, 0, true);
+      localParts.push(local, nameBytes, f.data);
+
+      var cen = new Uint8Array(46);
+      var cv = new DataView(cen.buffer);
+      cv.setUint32(0, 0x02014b50, true);
+      cv.setUint16(4, 20, true);
+      cv.setUint16(6, 20, true);
+      cv.setUint16(8, 0x0800, true);
+      cv.setUint16(10, 0, true);
+      cv.setUint16(12, dosTime, true);
+      cv.setUint16(14, dosDate, true);
+      cv.setUint32(16, crc, true);
+      cv.setUint32(20, f.data.length, true);
+      cv.setUint32(24, f.data.length, true);
+      cv.setUint16(28, nameBytes.length, true);
+      cv.setUint32(42, offset, true);
+      centralParts.push(cen, nameBytes);
+
+      offset += 30 + nameBytes.length + f.data.length;
+    }
+
+    var centralSize = centralParts.reduce(function (s, p) { return s + p.length; }, 0);
+    var end = new Uint8Array(22);
+    var ev = new DataView(end.buffer);
+    ev.setUint32(0, 0x06054b50, true);
+    ev.setUint16(8, files.length, true);
+    ev.setUint16(10, files.length, true);
+    ev.setUint32(12, centralSize, true);
+    ev.setUint32(16, offset, true);
+
+    return new Blob(localParts.concat(centralParts, [end]), { type: "application/zip" });
+  }
+
   /* ================= STATE ================= */
   var state = {
-    queue: TRACKS.slice(),       // current play queue (filtered+sorted)
+    queue: TRACKS.slice(),
     currentId: null,
     shuffle: false,
     repeat: false,
@@ -74,12 +150,75 @@
     view: "grid",
     favOnly: false,
     favorites: new Set(JSON.parse(localStorage.getItem("muzik_favs") || "[]")),
+    selected: new Set(),
     volume: parseFloat(localStorage.getItem("muzik_vol") || "0.8")
   };
 
   var audio = $("audio");
   audio.volume = state.volume;
   $("volume").value = Math.round(state.volume * 100);
+
+  /* ================= VISUALIZER ================= */
+  var audioCtx = null, analyser = null, freqData = null, vizFrame = null;
+  function initVisualizer() {
+    if (audioCtx) {
+      if (audioCtx.state === "suspended") audioCtx.resume().catch(function () {});
+      return;
+    }
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      audioCtx = new AC();
+      var src = audioCtx.createMediaElementSource(audio);
+      analyser = audioCtx.createAnalyser();
+      analyser.fftSize = 64;
+      src.connect(analyser);
+      analyser.connect(audioCtx.destination);
+      freqData = new Uint8Array(analyser.frequencyBinCount);
+    } catch (e) {
+      analyser = null;
+    }
+  }
+
+  function drawViz() {
+    var canvas = $("heroViz");
+    if (!canvas) return;
+    var ctx = canvas.getContext("2d");
+    var w = canvas.width, h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
+
+    var bars = 16;
+    var gap = 3;
+    var bw = (w - gap * (bars - 1)) / bars;
+    var playing = !audio.paused && state.currentId !== null;
+    if (analyser && playing) analyser.getByteFrequencyData(freqData);
+
+    var grad = ctx.createLinearGradient(0, h, 0, 0);
+    grad.addColorStop(0, "#8b5cf6");
+    grad.addColorStop(0.6, "#ec4899");
+    grad.addColorStop(1, "#06b6d4");
+    ctx.fillStyle = grad;
+
+    for (var i = 0; i < bars; i++) {
+      var val;
+      if (analyser && playing && freqData) {
+        val = freqData[i % freqData.length] / 255;
+      } else if (playing) {
+        val = 0.25 + 0.65 * Math.abs(Math.sin(Date.now() * 0.006 + i * 0.5));
+      } else {
+        val = 0.14 + 0.06 * Math.sin(i * 0.7);
+      }
+      var bh = Math.max(3, Math.round(val * h));
+      var x = i * (bw + gap);
+      var y = h - bh;
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(x, y, bw, bh, 2);
+      else ctx.rect(x, y, bw, bh);
+      ctx.fill();
+    }
+    vizFrame = requestAnimationFrame(drawViz);
+  }
+  drawViz();
 
   /* ================= FILTER / SORT ================= */
   function getVisible() {
@@ -98,6 +237,63 @@
     else if (state.sort === "duration-asc") list.sort(function (a, b) { return a.duration - b.duration; });
     return list;
   }
+
+  /* ================= SELECTION UI ================= */
+  function updateSelectionUI() {
+    var count = state.selected.size;
+    var bar = $("selectionBar");
+    bar.hidden = count === 0;
+    if (count > 0) {
+      var selectedTracks = TRACKS.filter(function (t) { return state.selected.has(t.id); });
+      var bytes = selectedTracks.reduce(function (s, t) { return s + (t.size || 0); }, 0);
+      $("selectionCount").textContent = count + (count === 1 ? " song selected" : " songs selected");
+      $("selectionSize").textContent = "(" + fmtBytes(bytes) + ")";
+      $("downloadSelectedBtn").textContent = count === 1 ? "⬇️ Download Selected (MP3)" : "⬇️ Download Selected (" + count + " ZIP)";
+    }
+    var visible = getVisible();
+    var allVisSelected = visible.length > 0 && visible.every(function (t) { return state.selected.has(t.id); });
+    $("selectVisibleBtn").textContent = allVisSelected ? "✕ Deselect Visible" : "☑ Select Visible";
+  }
+
+  function toggleSelect(id) {
+    if (state.selected.has(id)) state.selected.delete(id);
+    else state.selected.add(id);
+    renderLibrary();
+  }
+
+  $("selectVisibleBtn").addEventListener("click", function () {
+    var visible = getVisible();
+    if (!visible.length) return;
+    var allSel = visible.every(function (t) { return state.selected.has(t.id); });
+    visible.forEach(function (t) {
+      if (allSel) state.selected.delete(t.id);
+      else state.selected.add(t.id);
+    });
+    renderLibrary();
+  });
+
+  $("clearSelectionBtn").addEventListener("click", function () {
+    state.selected.clear();
+    renderLibrary();
+  });
+
+  $("playSelectedBtn").addEventListener("click", function () {
+    var list = TRACKS.filter(function (t) { return state.selected.has(t.id); });
+    if (!list.length) return;
+    state.queue = list.slice();
+    playTrack(list[0].id);
+    toast("Playing " + list.length + " selected tracks");
+  });
+
+  $("downloadSelectedBtn").addEventListener("click", function () {
+    var list = TRACKS.filter(function (t) { return state.selected.has(t.id); });
+    if (!list.length) return;
+    if (list.length === 1) {
+      downloadTrack(list[0].id, this);
+    } else {
+      downloadBundle(list, "muzik-selected-music", "muzik-selected-music.zip", "/api/download-selected?ids=" + list.map(function (t) { return t.id; }).join(","));
+    }
+  });
 
   /* ================= RENDER ================= */
   function renderGenres() {
@@ -121,17 +317,19 @@
     grid.className = "track-grid" + (state.view === "list" ? " list-view" : "");
     $("emptyState").hidden = list.length > 0;
     $("resultInfo").textContent = list.length === TRACKS.length
-      ? "Showing all " + TRACKS.length + " tracks"
+      ? "Showing all " + TRACKS.length + " tracks • Pick any to play or download"
       : "Showing " + list.length + " of " + TRACKS.length + " tracks";
 
     grid.innerHTML = list.map(function (t, i) {
       var isPlaying = t.id === state.currentId && !audio.paused;
       var isCurrent = t.id === state.currentId;
       var faved = state.favorites.has(t.id);
+      var selected = state.selected.has(t.id);
       return '' +
-      '<article class="track-card' + (isCurrent ? " playing" : "") + '" data-id="' + t.id + '">' +
+      '<article class="track-card' + (isCurrent ? " playing" : "") + (selected ? " selected" : "") + '" data-id="' + t.id + '">' +
         '<div class="track-cover">' +
           '<img src="' + t.cover + '" alt="' + esc(t.title) + ' cover" loading="lazy" />' +
+          '<button class="track-select-btn" data-action="select" title="Select for multi-download" aria-pressed="' + selected + '">' + (selected ? "✓" : "") + '</button>' +
           '<span class="track-index">#' + (i + 1) + '</span>' +
           '<span class="track-genre">' + esc(t.genre) + '</span>' +
           '<div class="cover-overlay"><button class="play-overlay" data-action="play" title="Play ' + esc(t.title) + '">' + (isPlaying ? "⏸" : "▶") + '</button></div>' +
@@ -140,7 +338,7 @@
           '<div class="track-info">' +
             '<div class="track-title">' + esc(t.title) + '</div>' +
             '<div class="track-artist">' + esc(t.artist) + '</div>' +
-            '<div class="track-meta"><span>⏱ ' + fmtTime(t.duration) + '</span><span>• MP3</span></div>' +
+            '<div class="track-meta"><span>⏱ ' + fmtTime(t.duration) + '</span><span>• ' + fmtBytes(t.size) + '</span><span>• MP3</span></div>' +
           '</div>' +
           '<div class="track-actions">' +
             '<button class="action-btn action-play" data-action="play">' + (isPlaying ? "⏸ Pause" : "▶ Play") + '</button>' +
@@ -160,13 +358,18 @@
           if (action === "play") toggleTrack(id);
           else if (action === "download") downloadTrack(id, btn);
           else if (action === "fav") toggleFav(id);
+          else if (action === "select") toggleSelect(id);
         });
       });
-      card.querySelector(".track-cover").addEventListener("click", function () { toggleTrack(id); });
+      card.querySelector(".track-cover").addEventListener("click", function (e) {
+        if (e.target.closest("[data-action='select']")) return;
+        toggleTrack(id);
+      });
     });
 
     renderQueue();
     updateFavUI();
+    updateSelectionUI();
   }
 
   function renderQueue() {
@@ -202,12 +405,12 @@
   }
 
   /* ================= PLAYER ================= */
-  function currentTrack() { return TRACKS.find(function (t) { return t.id === state.currentId; }) || null; }
   function queueIndex() { return state.queue.findIndex(function (t) { return t.id === state.currentId; }); }
 
   function playTrack(id) {
     var t = TRACKS.find(function (x) { return x.id === id; });
     if (!t) return;
+    initVisualizer();
     state.currentId = id;
     audio.src = t.url;
     audio.play().catch(function () { toast("Tap play again to start audio"); });
@@ -221,6 +424,7 @@
 
   function toggleTrack(id) {
     if (state.currentId === id) {
+      initVisualizer();
       if (audio.paused) audio.play().catch(function () {}); else audio.pause();
       updatePlayBtn(); renderLibrary();
     } else {
@@ -247,7 +451,10 @@
   }
 
   function updatePlayBtn() {
-    $("playBtn").textContent = audio.paused ? "▶" : "⏸";
+    var playing = !audio.paused && state.currentId !== null;
+    $("playBtn").textContent = playing ? "⏸" : "▶";
+    var eq = $("heroEq");
+    if (eq) eq.classList.toggle("playing", playing);
   }
 
   audio.addEventListener("play", function () { updatePlayBtn(); renderLibrary(); });
@@ -266,7 +473,7 @@
     $("duration").textContent = fmtTime(audio.duration);
   });
   audio.addEventListener("error", function () {
-    if (state.currentId) toast("Could not load audio. Check your connection and try again.");
+    if (state.currentId) toast("Could not load audio. Please try again.");
   });
 
   $("playBtn").addEventListener("click", function () {
@@ -274,6 +481,7 @@
       if (state.queue.length) playTrack(state.queue[0].id);
       return;
     }
+    initVisualizer();
     if (audio.paused) audio.play().catch(function () {}); else audio.pause();
   });
   $("nextBtn").addEventListener("click", function () { playNext(false); });
@@ -313,7 +521,7 @@
   /* ================= DOWNLOADS ================= */
   function setBtnLoading(btn, loading, label) {
     if (!btn) return;
-    if (loading) { btn.dataset.orig = btn.innerHTML; btn.innerHTML = "⏳ " + (label || "Downloading…"); btn.disabled = true; }
+    if (loading) { btn.dataset.orig = btn.innerHTML; btn.innerHTML = "⏳ " + (label || "Saving…"); btn.disabled = true; }
     else if (btn.dataset.orig) { btn.innerHTML = btn.dataset.orig; btn.disabled = false; }
   }
 
@@ -322,10 +530,9 @@
     if (!t) return;
     setBtnLoading(btn, true, "Saving…");
     toast("Downloading: " + t.title + " — " + t.artist);
-    // 1) Server proxy (works on local server + Vercel, guarantees a real download)
     fetch("/api/download?id=" + t.id)
       .then(function (r) {
-        if (!r.ok) throw new Error("proxy failed");
+        if (!r.ok) throw new Error("api failed");
         return r.blob();
       })
       .then(function (blob) {
@@ -335,10 +542,10 @@
         setBtnLoading(btn, false);
       })
       .catch(function () {
-        // 2) Direct fetch from the music host
+        // Direct same-origin static track fallback
         fetch(t.url)
           .then(function (r) {
-            if (!r.ok) throw new Error("direct failed");
+            if (!r.ok) throw new Error("static failed");
             return r.blob();
           })
           .then(function (blob) {
@@ -347,32 +554,39 @@
             setBtnLoading(btn, false);
           })
           .catch(function () {
-            // 3) Last resort: open the file in a new tab (right-click → Save as)
-            triggerDirectDownload(t.url, fileName(t));
-            toast("Opened " + t.title + " — use “Save as” to keep the file");
+            toast("❌ Download failed — please try again");
             setBtnLoading(btn, false);
           });
       });
   }
 
-  /* ---- Download ALL (ZIP) ---- */
+  /* ---- Download Bundle (Selected or All as ZIP) ---- */
   var dlAbort = null;
-  function openDlModal() { $("downloadModal").hidden = false; $("dlDone").hidden = true; $("dlCancel").hidden = false; setDlProgress(0, "Preparing your ZIP file with all " + TRACKS.length + " tracks."); }
+  function openDlModal(title, sub) {
+    $("downloadModal").hidden = false;
+    $("dlDone").hidden = true;
+    $("dlCancel").hidden = false;
+    $("dlTitle").textContent = title;
+    setDlProgress(0, sub);
+  }
   function closeDlModal() { $("downloadModal").hidden = true; }
   function setDlProgress(pct, msg) {
-    $("dlProgress").style.width = pct + "%";
+    $("dlProgress").style.width = Math.min(100, Math.max(0, pct)) + "%";
     $("dlPercent").textContent = Math.round(pct) + "%";
     if (msg) $("dlSub").textContent = msg;
   }
 
-  function downloadAll() {
-    openDlModal();
-    toast("Preparing full-library ZIP…");
+  function downloadBundle(tracks, folderName, zipName, apiEndpoint) {
+    var label = tracks.length === TRACKS.length ? "all " + tracks.length + " tracks" : tracks.length + " selected tracks";
+    openDlModal(
+      tracks.length === TRACKS.length ? "Downloading all music…" : "Downloading selected music…",
+      "Preparing " + zipName + " (" + label + ")."
+    );
+    toast("Preparing ZIP (" + label + ")…");
     dlAbort = new AbortController();
     var signal = dlAbort.signal;
 
-    // 1) Server endpoint (local Node server or Vercel function) — most reliable
-    fetch("/api/download-all", { signal: signal })
+    fetch(apiEndpoint, { signal: signal })
       .then(function (r) {
         if (!r.ok) throw new Error("server zip failed");
         var total = parseInt(r.headers.get("Content-Length") || "0", 10);
@@ -384,76 +598,70 @@
             if (res.done) return new Blob(chunks, { type: "application/zip" });
             chunks.push(res.value);
             received += res.value.length;
-            if (total > 0) setDlProgress((received / total) * 100, "Downloading all music… " + Math.round(received / 1048576) + " MB of " + Math.round(total / 1048576) + " MB");
-            else setDlProgress(Math.min(90, received / 100000), "Downloading all music… " + Math.round(received / 1048576) + " MB");
+            if (total > 0) setDlProgress((received / total) * 100, "Downloading… " + fmtBytes(received) + " of " + fmtBytes(total));
+            else setDlProgress(Math.min(90, received / 50000), "Downloading… " + fmtBytes(received));
             return pump();
           });
         }
         return pump();
       })
       .then(function (blob) {
-        if (blob.size < 1000) throw new Error("zip too small");
-        saveBlob(blob, "muzik-all-music.zip");
-        setDlProgress(100, "Done! Your ZIP with all " + TRACKS.length + " songs is downloading.");
+        if (blob.size < 500) throw new Error("zip too small");
+        saveBlob(blob, zipName);
+        setDlProgress(100, "Done! Your ZIP with " + label + " is downloading.");
         $("dlDone").hidden = false; $("dlCancel").hidden = true;
-        toast("✅ Full library downloaded as ZIP");
+        toast("✅ Downloaded " + zipName);
       })
       .catch(function (err) {
         if (err && err.name === "AbortError") { setDlProgress(0, "Cancelled."); return; }
-        // 2) Fallback: build the ZIP in the browser with JSZip (for static hosting)
-        setDlProgress(5, "Server unavailable — building ZIP in your browser…");
-        buildZipInBrowser(signal)
+        // Pure-JS same-origin browser ZIP fallback (no external CDN!)
+        setDlProgress(5, "Packing ZIP directly in your browser…");
+        buildZipInBrowser(tracks, folderName, signal)
           .then(function (blob) {
-            saveBlob(blob, "muzik-all-music.zip");
-            setDlProgress(100, "Done! Your ZIP with all " + TRACKS.length + " songs is downloading.");
+            saveBlob(blob, zipName);
+            setDlProgress(100, "Done! Your ZIP with " + label + " is downloading.");
             $("dlDone").hidden = false; $("dlCancel").hidden = true;
-            toast("✅ Full library downloaded as ZIP");
+            toast("✅ Downloaded " + zipName);
           })
           .catch(function (e2) {
             if (e2 && e2.name === "AbortError") { setDlProgress(0, "Cancelled."); return; }
-            setDlProgress(0, "Could not build the ZIP. Downloading songs one by one instead…");
-            toast("Downloading songs individually…");
-            TRACKS.forEach(function (t, i) {
-              setTimeout(function () { triggerDirectDownload(t.url, fileName(t)); }, i * 600);
-            });
-            $("dlDone").hidden = false; $("dlCancel").hidden = true;
+            setDlProgress(0, "Download failed — please check your connection and retry.");
+            toast("❌ Could not pack ZIP");
           });
       });
   }
 
-  function loadScript(src) {
-    return new Promise(function (resolve, reject) {
-      var s = document.createElement("script");
-      s.src = src; s.onload = resolve; s.onerror = reject;
-      document.head.appendChild(s);
+  function buildZipInBrowser(tracks, folderName, signal) {
+    var enc = new TextEncoder();
+    var playlistTxt = "Muzik — Music Playlist\n" + "=".repeat(22) + "\n\n" +
+      tracks.map(function (t, i) { return (i + 1) + ". " + t.artist + " - " + t.title + " [" + t.genre + "] (" + t.duration + "s)"; }).join("\n") + "\n";
+    var playlistM3u = "#EXTM3U\n" +
+      tracks.map(function (t) { return "#EXTINF:" + t.duration + "," + t.artist + " - " + t.title + "\n" + fileName(t); }).join("\n") + "\n";
+    var files = [
+      { name: folderName + "/playlist.txt", data: enc.encode(playlistTxt) },
+      { name: folderName + "/playlist.m3u", data: enc.encode(playlistM3u) }
+    ];
+    var chain = Promise.resolve();
+    tracks.forEach(function (t, i) {
+      chain = chain.then(function () {
+        if (signal && signal.aborted) throw new DOMException("Aborted", "AbortError");
+        setDlProgress(5 + (i / tracks.length) * 85, "Packing " + (i + 1) + "/" + tracks.length + ": " + t.title + "…");
+        return fetch(t.url, { signal: signal }).then(function (r) {
+          if (!r.ok) throw new Error("fetch failed");
+          return r.arrayBuffer();
+        }).then(function (buf) {
+          files.push({ name: folderName + "/" + fileName(t), data: new Uint8Array(buf) });
+        });
+      });
+    });
+    return chain.then(function () {
+      setDlProgress(95, "Finalizing ZIP…");
+      return buildBrowserZip(files);
     });
   }
 
-  function buildZipInBrowser(signal) {
-    return loadScript("https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js")
-      .then(function () {
-        if (typeof JSZip === "undefined") throw new Error("JSZip missing");
-        var zip = new JSZip();
-        var folder = zip.folder("muzik-all-music");
-        var playlist = "Muzik — All Music Playlist\n" + "=".repeat(28) + "\n\n" +
-          TRACKS.map(function (t, i) { return (i + 1) + ". " + t.artist + " - " + t.title + " (" + t.genre + ")"; }).join("\n") + "\n";
-        folder.file("playlist.txt", playlist);
-        var chain = Promise.resolve();
-        TRACKS.forEach(function (t, i) {
-          chain = chain.then(function () {
-            if (signal && signal.aborted) throw new DOMException("Aborted", "AbortError");
-            setDlProgress(5 + (i / TRACKS.length) * 80, "Fetching " + (i + 1) + "/" + TRACKS.length + ": " + t.title + "…");
-            return fetch(t.url, { signal: signal }).then(function (r) {
-              if (!r.ok) throw new Error("fetch failed");
-              return r.blob();
-            }).then(function (blob) { folder.file(fileName(t), blob); });
-          });
-        });
-        return chain.then(function () {
-          setDlProgress(90, "Packing ZIP…");
-          return zip.generateAsync({ type: "blob", compression: "STORE" });
-        });
-      });
+  function downloadAll() {
+    downloadBundle(TRACKS, "muzik-all-music", "muzik-all-music.zip", "/api/download-all");
   }
 
   $("dlCancel").addEventListener("click", function () {
@@ -468,7 +676,7 @@
     if (el) el.addEventListener("click", downloadAll);
   });
 
-  /* ================= SEARCH / FILTER UI ================= */
+  /* ================= SEARCH / NAV / FILTER UI ================= */
   function syncSearch(val) {
     state.search = val.trim();
     $("searchInput").value = val;
@@ -477,7 +685,10 @@
     renderLibrary();
   }
   $("searchInput").addEventListener("input", function () { syncSearch(this.value); });
-  $("navSearch").addEventListener("input", function () { syncSearch(this.value); });
+  $("navSearch").addEventListener("input", function () {
+    syncSearch(this.value);
+    if (this.value.trim()) $("library").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
   $("clearSearch").addEventListener("click", function () { syncSearch(""); });
   $("sortSelect").addEventListener("change", function () { state.sort = this.value; renderLibrary(); });
   $("favOnly").addEventListener("change", function () { state.favOnly = this.checked; renderLibrary(); });
@@ -493,11 +704,37 @@
     state.view = "list"; this.classList.add("active"); $("gridViewBtn").classList.remove("active"); renderLibrary();
   });
 
+  // Nav link handlers
+  document.querySelectorAll("[data-nav]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      var mode = link.getAttribute("data-nav");
+      document.querySelectorAll(".nav-link").forEach(function (n) { n.classList.remove("active"); });
+      var topMatch = document.querySelector('.nav-link[data-nav="' + mode + '"]');
+      if (topMatch) topMatch.classList.add("active");
+
+      if (mode === "library") {
+        state.favOnly = false;
+        $("favOnly").checked = false;
+        renderLibrary();
+      } else if (mode === "favorites") {
+        state.favOnly = true;
+        $("favOnly").checked = true;
+        renderLibrary();
+      } else if (mode === "genres") {
+        state.favOnly = false;
+        $("favOnly").checked = false;
+        renderLibrary();
+        setTimeout(function () { $("toolbar").scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+      }
+      $("mobileMenu").classList.remove("open");
+    });
+  });
+
   function playAll() {
     var list = getVisible();
     if (!list.length) { toast("No songs to play — check your filters"); return; }
     playTrack(list[0].id);
-    document.getElementById("library").scrollIntoView({ behavior: "smooth", block: "start" });
+    $("library").scrollIntoView({ behavior: "smooth", block: "start" });
   }
   $("heroPlayAll").addEventListener("click", playAll);
   $("toolbarPlayAll").addEventListener("click", playAll);
@@ -517,9 +754,6 @@
     var open = m.classList.toggle("open");
     this.setAttribute("aria-expanded", String(open));
   });
-  document.querySelectorAll(".mobile-menu a").forEach(function (a) {
-    a.addEventListener("click", function () { $("mobileMenu").classList.remove("open"); });
-  });
 
   /* Keyboard shortcuts */
   document.addEventListener("keydown", function (e) {
@@ -527,6 +761,7 @@
     if (tag === "input" || tag === "select" || tag === "textarea") return;
     if (e.code === "Space") {
       e.preventDefault();
+      initVisualizer();
       if (!state.currentId && state.queue.length) playTrack(state.queue[0].id);
       else if (audio.paused) audio.play().catch(function () {}); else audio.pause();
     } else if (e.key === "ArrowRight") playNext(false);
@@ -535,15 +770,24 @@
   });
 
   /* ================= INIT ================= */
-  (function init() {
+  function updateSummaryStats() {
     var totalSec = TRACKS.reduce(function (s, t) { return s + t.duration; }, 0);
+    var totalBytes = TRACKS.reduce(function (s, t) { return s + (t.size || 0); }, 0);
     var genres = TRACKS.map(function (t) { return t.genre; }).filter(function (v, i, a) { return a.indexOf(v) === i; });
     $("statTracks").textContent = TRACKS.length;
     $("statDuration").textContent = fmtTotal(totalSec);
     $("statGenres").textContent = genres.length;
-    $("footerInfo").textContent = TRACKS.length + " tracks • " + fmtTotal(totalSec) + " • MP3 • No sign-up needed";
+    $("statSize").textContent = fmtBytes(totalBytes);
+    $("eyebrowText").textContent = TRACKS.length + " tracks • " + fmtBytes(totalBytes) + " • Free forever";
+    $("bannerSub").textContent = "All " + TRACKS.length + " MP3 tracks (" + fmtBytes(totalBytes) + " total), neatly packed with playlist files (.txt & .m3u). One click — no sign-up, no limits.";
+    $("footerInfo").textContent = TRACKS.length + " tracks • " + fmtTotal(totalSec) + " • " + fmtBytes(totalBytes) + " • MP3 • No sign-up needed";
+  }
+
+  (function init() {
+    updateSummaryStats();
     renderGenres();
     renderLibrary();
     updateFavUI();
+    updatePlayBtn();
   })();
 })();

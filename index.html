@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Muzik — All Music, Free Downloads</title>
-<meta name="description" content="Muzik — Browse all music, play instantly, and download any song or the entire library as a ZIP." />
+<meta name="description" content="Muzik — Browse all music, play instantly, select &amp; download the songs you want, or download the entire library as a single ZIP." />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>" />
 <link rel="stylesheet" href="styles.css" />
 </head>
@@ -37,10 +37,10 @@
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#library">Library</a>
-    <a href="#library">Genres</a>
-    <a href="#library">Favorites</a>
-    <a href="#about">About</a>
+    <a href="#library" data-nav="library">Library</a>
+    <a href="#library" data-nav="genres">Genres</a>
+    <a href="#library" data-nav="favorites">Favorites</a>
+    <a href="#about" data-nav="about">About</a>
     <button class="btn btn-download-all" id="mobileDownloadAll">⬇️ Download All Music (ZIP)</button>
   </div>
 </header>
@@ -55,9 +55,9 @@
   </div>
   <div class="hero-inner">
     <div class="hero-copy">
-      <div class="hero-eyebrow"><span class="pulse-dot"></span> 16 tracks • MP3 • Free forever</div>
+      <div class="hero-eyebrow"><span class="pulse-dot"></span> <span id="eyebrowText">16 tracks • MP3 • Free forever</span></div>
       <h1>All music.<br /><span class="grad">One click away.</span></h1>
-      <p class="hero-sub">Browse the full library, play any song instantly, download the tracks you want — or grab <strong>everything at once</strong> as a single ZIP file.</p>
+      <p class="hero-sub">Browse the full library, play any song instantly, download the exact tracks you want — or grab <strong>everything at once</strong> as a single ZIP file.</p>
       <div class="hero-ctas">
         <button class="btn btn-primary btn-lg" id="heroPlayAll">▶ Play All</button>
         <button class="btn btn-download-all btn-lg" id="heroDownloadAll">⬇️ Download All Music</button>
@@ -67,19 +67,20 @@
         <div class="stat"><span class="stat-num" id="statTracks">16</span><span class="stat-label">Tracks</span></div>
         <div class="stat"><span class="stat-num" id="statDuration">—</span><span class="stat-label">Total length</span></div>
         <div class="stat"><span class="stat-num" id="statGenres">—</span><span class="stat-label">Genres</span></div>
-        <div class="stat"><span class="stat-num">MP3</span><span class="stat-label">High quality</span></div>
+        <div class="stat"><span class="stat-num" id="statSize">—</span><span class="stat-label">Total ZIP</span></div>
       </div>
     </div>
     <div class="hero-visual" aria-hidden="true">
       <div class="hero-card-stack">
-        <div class="hero-card hc-1"><img src="https://picsum.photos/seed/muzik-hero1/400/400" alt="" loading="lazy" /><span>Neon Horizons</span></div>
-        <div class="hero-card hc-2"><img src="https://picsum.photos/seed/muzik-hero2/400/400" alt="" loading="lazy" /><span>Midnight Drive</span></div>
-        <div class="hero-card hc-3"><img src="https://picsum.photos/seed/muzik-hero3/400/400" alt="" loading="lazy" /><span>Golden Hour</span></div>
-        <div class="hero-card hc-4"><img src="https://picsum.photos/seed/muzik-hero4/400/400" alt="" loading="lazy" /><span>Pulse</span></div>
+        <div class="hero-card hc-1"><img src="/covers/01-neon-horizons.svg" alt="" /><span>Neon Horizons</span></div>
+        <div class="hero-card hc-2"><img src="/covers/02-midnight-drive.svg" alt="" /><span>Midnight Drive</span></div>
+        <div class="hero-card hc-3"><img src="/covers/03-golden-hour.svg" alt="" /><span>Golden Hour</span></div>
+        <div class="hero-card hc-4"><img src="/covers/05-pulse.svg" alt="" /><span>Pulse</span></div>
       </div>
       <div class="hero-now" id="heroNow">
-        <span class="eq"><i></i><i></i><i></i><i></i></span>
-        <div><strong id="heroNowTitle">Ready to play</strong><small id="heroNowSub">Pick any track below</small></div>
+        <span class="eq" id="heroEq"><i></i><i></i><i></i><i></i></span>
+        <div class="hero-now-meta"><strong id="heroNowTitle">Ready to play</strong><small id="heroNowSub">Pick any track below</small></div>
+        <canvas id="heroViz" width="120" height="32"></canvas>
       </div>
     </div>
   </div>
@@ -94,6 +95,7 @@
     </div>
     <div class="library-head-actions">
       <button class="btn btn-secondary" id="toolbarPlayAll">▶ Play All</button>
+      <button class="btn btn-secondary" id="selectVisibleBtn">☑ Select Visible</button>
       <button class="btn btn-download-all" id="toolbarDownloadAll">⬇️ Download All (ZIP)</button>
     </div>
   </div>
@@ -103,7 +105,7 @@
     <div class="toolbar-row">
       <div class="search-box">
         <span>🔍</span>
-        <input id="searchInput" type="search" placeholder="Search by title or artist…" autocomplete="off" />
+        <input id="searchInput" type="search" placeholder="Search by title, artist, or genre…" autocomplete="off" />
         <button class="clear-btn" id="clearSearch" title="Clear search" hidden>✕</button>
       </div>
       <div class="toolbar-controls">
@@ -140,7 +142,7 @@
     <div class="db-icon">📦</div>
     <div class="db-copy">
       <h3>Want everything? Get the full library in one ZIP.</h3>
-      <p>All 16 MP3 tracks, neatly packed with a playlist file. One click — no sign-up, no limits.</p>
+      <p id="bannerSub">All 16 MP3 tracks, neatly packed with playlist files (.txt &amp; .m3u). One click — no sign-up, no limits.</p>
     </div>
     <button class="btn btn-download-all btn-lg" id="bannerDownloadAll">⬇️ Download All Music (.zip)</button>
   </section>
@@ -150,11 +152,11 @@
 <section class="about" id="about">
   <h2>About Muzik</h2>
   <div class="about-grid">
-    <div class="about-card"><div class="about-icon">🎵</div><h3>Play instantly</h3><p>Stream any track right in your browser with a full player — shuffle, repeat, queue and volume included.</p></div>
-    <div class="about-card"><div class="about-icon">⬇️</div><h3>Download what you want</h3><p>Every song has its own download button. Save MP3s one by one, exactly when you need them.</p></div>
-    <div class="about-card"><div class="about-icon">📦</div><h3>Or download everything</h3><p>The “Download All” button packs the entire library into a single ZIP file with a playlist.</p></div>
+    <div class="about-card"><div class="about-icon">🎵</div><h3>Play instantly</h3><p>Stream any track right in your browser with a full player — shuffle, repeat, seek, queue, and live visualizer included.</p></div>
+    <div class="about-card"><div class="about-icon">⬇️</div><h3>Download what you want</h3><p>Download any song as an MP3 in one click, or select multiple tracks to bundle just your favorites into a custom ZIP.</p></div>
+    <div class="about-card"><div class="about-icon">📦</div><h3>Or download everything</h3><p>The “Download All” button packs the entire music library into a single ZIP archive with ready-to-use playlist files.</p></div>
   </div>
-  <p class="about-note">Music provided for demo listening via SoundHelix sample tracks. Covers via Picsum.</p>
+  <p class="about-note">All tracks and artwork are included directly in this library for instant playback and royalty-free offline downloads.</p>
 </section>
 
 <footer class="footer">
@@ -162,11 +164,25 @@
   <p class="footer-small" id="footerInfo">16 tracks • MP3 • No sign-up needed</p>
 </footer>
 
+<!-- ===== SELECTION BAR ===== -->
+<div class="selection-bar" id="selectionBar" hidden>
+  <div class="selection-info">
+    <span class="selection-dot"></span>
+    <strong id="selectionCount">0 songs selected</strong>
+    <small id="selectionSize"></small>
+  </div>
+  <div class="selection-actions">
+    <button class="btn btn-secondary" id="playSelectedBtn">▶ Play Selected</button>
+    <button class="btn btn-download-all" id="downloadSelectedBtn">⬇️ Download Selected (ZIP)</button>
+    <button class="btn btn-ghost" id="clearSelectionBtn">Clear</button>
+  </div>
+</div>
+
 <!-- ===== PLAYER BAR ===== -->
 <div class="player" id="player">
   <div class="player-inner">
     <div class="player-track">
-      <img id="playerCover" src="https://picsum.photos/seed/muzik-hero1/100/100" alt="Current track cover" />
+      <img id="playerCover" src="/covers/01-neon-horizons.svg" alt="Current track cover" />
       <div class="player-meta">
         <strong id="playerTitle">No track selected</strong>
         <small id="playerArtist">Press play on any song</small>
@@ -203,7 +219,7 @@
 </aside>
 <div class="overlay" id="overlay"></div>
 
-<!-- ===== DOWNLOAD ALL MODAL ===== -->
+<!-- ===== DOWNLOAD MODAL ===== -->
 <div class="modal" id="downloadModal" role="dialog" aria-modal="true" aria-labelledby="dlTitle" hidden>
   <div class="modal-card">
     <div class="modal-icon">📦</div>

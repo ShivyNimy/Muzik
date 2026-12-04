@@ -1,6 +1,6 @@
-/* Vercel serverless: GET /api/download?id=1 — proxy a single MP3 as a download */
-const { TRACKS, fileName } = require("../lib/tracks");
-const { fetchBuffer } = require("../lib/fetchBuffer");
+/* Vercel serverless: GET /api/download?id=1 — download a single MP3 */
+const fs = require("fs").promises;
+const { TRACKS, fileName, trackFilePath } = require("../lib/tracks");
 
 module.exports = async (req, res) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -11,14 +11,15 @@ module.exports = async (req, res) => {
     return res.json({ error: "Track not found" });
   }
   try {
-    const buf = await fetchBuffer(track.url);
+    const buf = await fs.readFile(trackFilePath(process.cwd(), track));
+    const dlName = fileName(track).replace(/"/g, "");
     res.setHeader("Content-Type", "audio/mpeg");
-    res.setHeader("Content-Disposition", `attachment; filename="${fileName(track).replace(/"/g, "")}"`);
+    res.setHeader("Content-Disposition", `attachment; filename="${dlName}"; filename*=UTF-8''${encodeURIComponent(dlName)}`);
     res.setHeader("Content-Length", buf.length);
     res.setHeader("Cache-Control", "no-store");
     res.end(buf);
   } catch (e) {
-    res.statusCode = 502;
-    res.json({ error: "Failed to fetch audio", detail: String(e.message || e) });
+    res.statusCode = 500;
+    res.json({ error: "Failed to read track", detail: String(e.message || e) });
   }
 };
