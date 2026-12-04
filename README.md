@@ -1,5 +1,7 @@
 # 🎵 Muzik — All Music, Free Downloads
 
+🌐 **Live Site:** https://muzik-bice.vercel.app
+
 A music library website where **all music is available in one place**: browse the full catalog, play any song instantly, **download the specific songs you want** (individually or by selecting multiple tracks into a custom ZIP), or **download all music at once** as a single ZIP archive.
 
 ## ✨ Features
