@@ -1,11 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
-    { "source": "/api/download-all", "destination": "/api/download-all.js" },
-    { "source": "/api/download", "destination": "/api/download.js" }
-  ],
   "functions": {
-    "api/download-all.js": { "maxDuration": 60 },
-    "api/download.js": { "maxDuration": 30 }
+    "api/*.js": {
+      "includeFiles": "public/tracks/**"
+    }
   }
 }
