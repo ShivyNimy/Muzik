@@ -42,13 +42,14 @@ This repo is Vercel-ready out of the box:
 ## 📁 Project structure
 
 ```
-index.html      — page markup
-styles.css      — styling (dark theme, responsive, selection bar, player)
-app.js          — library, multi-select, player, visualizer & browser ZIP fallback
-server.js       — local Node server (HTTP Range streaming + download APIs)
-tracks/         — 16 stereo MP3 music files
-covers/         — 16 SVG album covers
-api/            — Vercel serverless functions (tracks, download, download-selected, download-all)
-lib/            — shared track catalog & ZIP builder
+public/
+  index.html    — page markup
+  styles.css    — styling (dark theme, responsive, selection bar, lyrics drawer, player)
+  app.js        — library, multi-select, player, lyrics, visualizer & browser ZIP fallback
+  tracks/       — 16 stereo MP3 music files
+  covers/       — 16 SVG album covers
+server.js       — local Node server (HTTP Range streaming + download & lyrics APIs)
+api/            — Vercel serverless functions (tracks, lyrics, download, download-selected, download-all)
+lib/            — shared track catalog, lyrics, & ZIP builder
 vercel.json     — Vercel config
 ```

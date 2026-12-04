@@ -9,6 +9,7 @@ const { buildZip } = require("./lib/zip");
 
 const PORT = process.env.PORT || 3000;
 const ROOT = __dirname;
+const STATIC_ROOT = path.join(ROOT, "public");
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -25,8 +26,8 @@ const MIME = {
 
 async function serveStatic(req, res, pathname) {
   let cleanPath = decodeURIComponent(pathname === "/" ? "/index.html" : pathname);
-  const filePath = path.normalize(path.join(ROOT, cleanPath));
-  if (!filePath.startsWith(ROOT)) {
+  const filePath = path.normalize(path.join(STATIC_ROOT, cleanPath));
+  if (!filePath.startsWith(STATIC_ROOT)) {
     res.writeHead(403, { "Content-Type": "text/plain" });
     return res.end("Forbidden");
   }
