@@ -6,6 +6,7 @@ const path = require("path");
 const { TRACKS, fileName, trackFilePath, buildPlaylistTxt, buildPlaylistM3u } = require("./lib/tracks");
 const { LYRICS, formatLyricsTxt, formatLyricsLrc } = require("./lib/lyrics");
 const { buildZip } = require("./lib/zip");
+const { fetchKeyStatus, fetchModels, callOpenRouter } = require("./lib/openrouter");
 
 const PORT = process.env.PORT || 3000;
 const ROOT = __dirname;
@@ -101,6 +102,55 @@ const server = http.createServer(async (req, res) => {
   const pathname = url.pathname;
 
   res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+
+  if (req.method === "OPTIONS") {
+    res.writeHead(204);
+    return res.end();
+  }
+
+  if (pathname === "/api/openrouter") {
+    const origin = `http://${req.headers.host || `localhost:${PORT}`}`;
+    try {
+      if (req.method === "GET") {
+        const action = String(url.searchParams.get("action") || "status").toLowerCase();
+        res.writeHead(200, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" });
+        if (action === "models") {
+          const freeOnly = url.searchParams.get("free") === "1" || url.searchParams.get("free") === "true";
+          const limit = parseInt(url.searchParams.get("limit") || "50", 10) || 50;
+          return res.end(JSON.stringify(await fetchModels({ freeOnly, limit, siteOrigin: origin })));
+        }
+        return res.end(JSON.stringify(await fetchKeyStatus(origin)));
+      }
+      if (req.method === "POST") {
+        const body = await new Promise((resolve, reject) => {
+          let raw = "";
+          req.on("data", (c) => { raw += c; if (raw.length > 100000) reject(new Error("Body too large")); });
+          req.on("end", () => {
+            if (!raw.trim()) return resolve({});
+            try { resolve(JSON.parse(raw)); } catch (e) { reject(e); }
+          });
+          req.on("error", reject);
+        });
+        const result = await callOpenRouter({
+          mode: body.mode || "recommend",
+          prompt: body.prompt || "",
+          trackId: body.trackId ?? null,
+          model: body.model || "",
+          messages: body.messages || null,
+          siteOrigin: origin
+        });
+        res.writeHead(result.status, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" });
+        return res.end(JSON.stringify(result.body));
+      }
+      res.writeHead(405, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify({ error: "Method not allowed" }));
+    } catch (e) {
+      res.writeHead(500, { "Content-Type": "application/json" });
+      return res.end(JSON.stringify({ ok: false, error: "OpenRouter request failed", detail: String(e.message || e) }));
+    }
+  }
 
   if (pathname === "/api/tracks") {
     res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });

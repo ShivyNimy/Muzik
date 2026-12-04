@@ -29,13 +29,13 @@ npm start
 
 No dependencies needed — the server uses only Node.js built-ins (Node ≥ 18).
 
-## ☁️ Deploy on Vercel
+## ☁️ Deploy on Vercel & OpenRouter AI DJ
 
-This repo is Vercel-ready out of the box:
-
-1. Push to GitHub
-2. Import the repo at [vercel.com/new](https://vercel.com/new) (Framework: **Other**)
-3. Deploy — the `api/` serverless functions and static `tracks/` + `covers/` assets work seamlessly
+1. Push to GitHub and import the repo at [vercel.com/new](https://vercel.com/new) (Framework: **Other** / `eleventy` with output `public`)
+2. To enable the built-in **✨ AI DJ (OpenRouter)** mix builder, model fetcher, and lyric breakdown, add this Environment Variable in **Vercel Project Settings → Environment Variables**:
+   - **`OPENROUTER_API_KEY`** = your OpenRouter secret key (`sk-or-v1-...`)
+   - **`OPENROUTER_MODEL`** *(optional)* = defaults to `openrouter/free`
+3. Redeploy after adding the variable.
 
 ## 📡 API
 
@@ -46,6 +46,9 @@ This repo is Vercel-ready out of the box:
 | `GET /api/download?id=1` | Download a single track as MP3 |
 | `GET /api/download-selected?ids=1,9,10` | Download selected tracks as a ZIP |
 | `GET /api/download-all` | Download the full library as a ZIP |
+| `GET /api/openrouter?action=status` | Check `OPENROUTER_API_KEY` status & key limits |
+| `GET /api/openrouter?action=models` | Fetch live available models from OpenRouter |
+| `POST /api/openrouter` | Generate AI DJ mixes (`mode: "recommend"`), track breakdowns (`mode: "explain"`), or chat (`mode: "chat"`) |
 
 ## 📁 Project structure
 

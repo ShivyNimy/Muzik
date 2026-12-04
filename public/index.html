@@ -30,6 +30,9 @@
         <span class="nav-search-icon">🔍</span>
         <input id="navSearch" type="search" placeholder="Search songs, artists…" autocomplete="off" />
       </div>
+      <button class="btn btn-ai" id="navAiBtn" title="Ask OpenRouter AI DJ">
+        <span class="btn-icon">✨</span><span class="btn-label">AI DJ</span>
+      </button>
       <button class="btn btn-download-all" id="navDownloadAll" title="Download all 30 songs as one ZIP">
         <span class="btn-icon">⬇️</span><span class="btn-label">Download All</span>
       </button>
@@ -41,6 +44,7 @@
     <a href="#library" data-nav="genres">Genres</a>
     <a href="#library" data-nav="favorites">Favorites</a>
     <a href="#about" data-nav="about">About</a>
+    <button class="btn btn-ai" id="mobileAiBtn">✨ AI DJ (OpenRouter)</button>
     <button class="btn btn-download-all" id="mobileDownloadAll">⬇️ Download All Music (ZIP)</button>
   </div>
 </header>
@@ -60,6 +64,7 @@
       <p class="hero-sub">Browse the full studio library — including <strong>Drift, Aggressive &amp; Brazilian Phonk, NEFFEX Vocal Rock/Hip-Hop/Pop, R&amp;B, Dance &amp; Lo-Fi</strong> — stream instantly, read synced lyrics, or grab <strong>everything at once</strong> as a single ZIP.</p>
       <div class="hero-ctas">
         <button class="btn btn-primary btn-lg" id="heroPlayAll">▶ Play All</button>
+        <button class="btn btn-ai btn-lg" id="heroAiBtn">✨ AI DJ Mix</button>
         <button class="btn btn-download-all btn-lg" id="heroDownloadAll">⬇️ Download All Music</button>
         <a class="btn btn-ghost btn-lg" href="#library">Browse Library ↓</a>
       </div>
@@ -235,12 +240,64 @@
   </div>
   <div class="lyrics-toolbar">
     <button class="btn btn-primary btn-sm" id="lyricsPlayBtn">▶ Play</button>
+    <button class="btn btn-ai btn-sm" id="lyricsAiBtn">✨ AI Vibe</button>
     <button class="btn btn-secondary btn-sm" id="lyricsCopyBtn">📋 Copy</button>
     <button class="btn btn-secondary btn-sm" id="lyricsDlTxtBtn">⬇️ .TXT</button>
     <button class="btn btn-secondary btn-sm" id="lyricsDlLrcBtn">⬇️ .LRC</button>
   </div>
+  <div class="lyrics-ai-box" id="lyricsAiBox" hidden></div>
   <div class="lyrics-body" id="lyricsBody"></div>
   <div class="lyrics-foot">Click any line to jump there in the song • Press <strong>L</strong> to toggle</div>
+</aside>
+
+<!-- ===== AI DJ PANEL (OPENROUTER) ===== -->
+<aside class="ai-panel" id="aiPanel" aria-hidden="true">
+  <div class="ai-head">
+    <div class="ai-head-title">
+      <span style="font-size:1.5rem">✨</span>
+      <div>
+        <h3>Muzik AI DJ</h3>
+        <small>Powered by OpenRouter API</small>
+      </div>
+    </div>
+    <button class="icon-btn" id="aiClose" title="Close AI DJ">✕</button>
+  </div>
+  <div class="ai-status">
+    <div class="ai-status-left">
+      <span class="ai-dot" id="aiStatusDot"></span>
+      <span class="ai-status-meta" id="aiStatusText">Checking OpenRouter status…</span>
+    </div>
+    <button class="btn btn-secondary btn-sm" id="aiRefreshModelsBtn" title="Fetch available models from OpenRouter">🔄 Models</button>
+  </div>
+  <div class="ai-controls">
+    <div class="ai-row">
+      <select class="ai-select" id="aiModelSelect" aria-label="OpenRouter Model">
+        <option value="openrouter/free">openrouter/free (Free Auto Router)</option>
+        <option value="openrouter/auto">openrouter/auto (OpenRouter Auto)</option>
+      </select>
+      <select class="ai-select" id="aiModeSelect" style="flex:0 0 auto;min-width:120px" aria-label="AI Mode">
+        <option value="recommend">Mix Builder</option>
+        <option value="chat">AI Chat</option>
+      </select>
+    </div>
+    <div class="ai-chips">
+      <button class="ai-chip" data-ai-prompt="Build an aggressive drift phonk & workout mix">🔥 Gym Phonk</button>
+      <button class="ai-chip" data-ai-prompt="Late night car drift phonk & synthwave playlist">🚗 Night Drive</button>
+      <button class="ai-chip" data-ai-prompt="Hype English vocal rap and rock motivation songs">🎤 Motivation</button>
+      <button class="ai-chip" data-ai-prompt="Chill rainy lo-fi and ambient study session">☕ Study Lo-Fi</button>
+      <button class="ai-chip" data-ai-prompt="Brazilian baile phonk and high energy dance party">🇧🇷 Party Mix</button>
+    </div>
+    <form class="ai-input-wrap" id="aiForm">
+      <input class="ai-input" id="aiPrompt" type="text" placeholder="Describe a mood, genre, or ask AI DJ…" autocomplete="off" />
+      <button class="btn btn-ai" id="aiAskBtn" type="submit">Ask</button>
+    </form>
+  </div>
+  <div class="ai-body" id="aiResult">
+    <div class="ai-card">
+      <h4>Ask OpenRouter AI DJ anything</h4>
+      <p>Tap a mood chip or type a vibe above to build an instant playable &amp; downloadable mix from Muzik's 30-track catalog using OpenRouter.</p>
+    </div>
+  </div>
 </aside>
 <div class="overlay" id="overlay"></div>
 

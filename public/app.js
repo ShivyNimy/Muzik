@@ -2608,6 +2608,8 @@
     var t = TRACKS.find(function (x) { return x.id === id; });
     if (!t) return;
     state.lyricsTrackId = id;
+    var aiBox = $("lyricsAiBox");
+    if (aiBox) { aiBox.hidden = true; aiBox.innerHTML = ""; }
     var lines = LYRICS[id] || [];
     $("lyricsCover").src = t.cover;
     $("lyricsGenre").textContent = t.genre + (t.vocals ? " • Synced Lyrics" : " • Beat Map");
@@ -2672,16 +2674,24 @@
     });
   }
 
+  function syncOverlay() {
+    var anyOpen = $("queuePanel").classList.contains("open") ||
+      $("lyricsPanel").classList.contains("open") ||
+      ($("aiPanel") && $("aiPanel").classList.contains("open"));
+    $("overlay").classList.toggle("show", Boolean(anyOpen));
+  }
+
   function setLyricsOpen(open, id) {
     if (open) {
       setQueueOpen(false);
+      setAiOpen(false);
       var targetId = id || state.currentId || (state.queue[0] && state.queue[0].id) || TRACKS[0].id;
       renderLyrics(targetId);
     }
     $("lyricsPanel").classList.toggle("open", open);
     $("lyricsPanel").setAttribute("aria-hidden", String(!open));
-    $("overlay").classList.toggle("show", open || $("queuePanel").classList.contains("open"));
     $("playerLyrics").classList.toggle("active", open);
+    syncOverlay();
   }
 
   function openLyrics(id) { setLyricsOpen(true, id); }
@@ -2698,6 +2708,44 @@
   $("lyricsClose").addEventListener("click", closeLyrics);
   $("lyricsPlayBtn").addEventListener("click", function () {
     if (state.lyricsTrackId) toggleTrack(state.lyricsTrackId);
+  });
+  $("lyricsAiBtn").addEventListener("click", function () {
+    var id = state.lyricsTrackId || state.currentId || TRACKS[0].id;
+    var box = $("lyricsAiBox");
+    var btn = this;
+    setBtnLoading(btn, true, "Thinking…");
+    box.hidden = false;
+    box.innerHTML = '<strong>✨ OpenRouter AI Analysis</strong><p>Analyzing track vibe &amp; similar picks…</p>';
+    fetch("/api/openrouter", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: "explain", trackId: id, model: $("aiModelSelect") ? $("aiModelSelect").value : "" })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        setBtnLoading(btn, false);
+        if (!data.ok) {
+          box.innerHTML = '<strong>✨ OpenRouter Setup Needed</strong><p>' + esc(data.error || "Could not reach OpenRouter.") + '</p>';
+          return;
+        }
+        var tags = (data.vibeTags || []).map(function (v) { return '<span class="vocal-pill">' + esc(v) + '</span>'; }).join(" ");
+        var sim = (data.tracks || []).map(function (st) {
+          return '<button class="ai-chip" data-play-id="' + st.id + '">▶ ' + esc(st.title) + '</button>';
+        }).join(" ");
+        box.innerHTML = '<strong>✨ ' + esc(data.model || "OpenRouter") + '</strong>' +
+          '<p>' + esc(data.reply) + '</p>' +
+          (tags ? '<div style="margin-top:.45rem;display:flex;gap:.35rem;flex-wrap:wrap">' + tags + '</div>' : '') +
+          (sim ? '<div style="margin-top:.55rem;display:flex;gap:.35rem;flex-wrap:wrap;align-items:center"><small style="color:var(--muted)">Similar:</small>' + sim + '</div>' : '');
+        box.querySelectorAll("[data-play-id]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            playTrack(parseInt(b.getAttribute("data-play-id"), 10));
+          });
+        });
+      })
+      .catch(function () {
+        setBtnLoading(btn, false);
+        box.innerHTML = '<strong>✨ Error</strong><p>Failed to reach /api/openrouter.</p>';
+      });
   });
   $("lyricsCopyBtn").addEventListener("click", function () {
     var t = TRACKS.find(function (x) { return x.id === state.lyricsTrackId; });
@@ -2724,20 +2772,198 @@
     toast("⬇️ Saved synced lyrics (.lrc)");
   });
 
+  /* ================= AI DJ (OPENROUTER) ================= */
+  var aiStatusLoaded = false;
+  function checkAiStatus() {
+    var dot = $("aiStatusDot");
+    var txt = $("aiStatusText");
+    fetch("/api/openrouter?action=status")
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        aiStatusLoaded = true;
+        if (data.configured && data.valid) {
+          dot.className = "ai-dot ok";
+          var rem = data.keyInfo && data.keyInfo.limit_remaining != null
+            ? " • Limit rem: $" + Number(data.keyInfo.limit_remaining).toFixed(2)
+            : "";
+          txt.textContent = "OpenRouter connected (" + (data.defaultModel || "openrouter/free") + ")" + rem;
+        } else if (data.configured) {
+          dot.className = "ai-dot warn";
+          txt.textContent = "Key set, check error: " + (data.error || "invalid key");
+        } else {
+          dot.className = "ai-dot warn";
+          txt.textContent = "Add OPENROUTER_API_KEY on Vercel -> Env Vars";
+        }
+        if (data.defaultModel && $("aiModelSelect")) {
+          var sel = $("aiModelSelect");
+          if (!Array.from(sel.options).some(function (o) { return o.value === data.defaultModel; })) {
+            var opt = document.createElement("option");
+            opt.value = data.defaultModel; opt.textContent = data.defaultModel + " (Env Default)";
+            sel.insertBefore(opt, sel.firstChild);
+          }
+          sel.value = data.defaultModel;
+        }
+      })
+      .catch(function () {
+        dot.className = "ai-dot warn";
+        txt.textContent = "Could not check /api/openrouter";
+      });
+  }
+
+  function loadOpenRouterModels() {
+    var btn = $("aiRefreshModelsBtn");
+    setBtnLoading(btn, true, "Loading…");
+    fetch("/api/openrouter?action=models&limit=60")
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        setBtnLoading(btn, false);
+        var sel = $("aiModelSelect");
+        var prev = sel.value;
+        var list = data.models || [];
+        if (!list.length) { toast("No models returned"); return; }
+        sel.innerHTML = list.map(function (m) {
+          return '<option value="' + esc(m.id) + '">' + esc(m.name) + (m.is_free ? " [FREE]" : "") + '</option>';
+        }).join("");
+        if (Array.from(sel.options).some(function (o) { return o.value === prev; })) sel.value = prev;
+        toast("✅ Loaded " + list.length + " OpenRouter models");
+      })
+      .catch(function () {
+        setBtnLoading(btn, false);
+        toast("❌ Could not fetch OpenRouter models");
+      });
+  }
+
+  function runAiQuery(promptText) {
+    var prompt = (promptText || $("aiPrompt").value || "").trim();
+    if (!prompt) { toast("Type a prompt or tap a mood chip"); return; }
+    $("aiPrompt").value = prompt;
+    var mode = $("aiModeSelect").value || "recommend";
+    var model = $("aiModelSelect").value || "";
+    var btn = $("aiAskBtn");
+    var out = $("aiResult");
+    setBtnLoading(btn, true, "Thinking…");
+    out.innerHTML = '<div class="ai-card"><h4>✨ Asking OpenRouter (' + esc(model || "openrouter/free") + ')…</h4><p>Fetching live response &amp; matching tracks…</p></div>';
+
+    fetch("/api/openrouter", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mode: mode, prompt: prompt, model: model })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        setBtnLoading(btn, false);
+        if (!data.ok) {
+          out.innerHTML = '<div class="ai-card"><h4>⚠️ OpenRouter Notice</h4><p>' + esc(data.error || "Request failed") +
+            '</p><p style="margin-top:.5rem;color:var(--accent3)">Add <strong>OPENROUTER_API_KEY</strong> in Vercel → Project Settings → Environment Variables, then redeploy.</p></div>';
+          return;
+        }
+        var recTracks = data.tracks || [];
+        var cardsHtml = recTracks.map(function (t) {
+          return '<div class="ai-track-row" data-id="' + t.id + '">' +
+            '<img src="' + t.cover + '" alt="" />' +
+            '<div class="ai-track-meta"><strong>' + esc(t.title) + '</strong><small>' + esc(t.artist) + ' • ' + esc(t.genre) + ' • ' + fmtTime(t.duration) + '</small></div>' +
+            '<button class="icon-btn" data-ai-play="' + t.id + '" title="Play">▶</button>' +
+            '<button class="icon-btn" data-ai-dl="' + t.id + '" title="Download MP3">⬇️</button>' +
+          '</div>';
+        }).join("");
+
+        var actionsHtml = recTracks.length
+          ? '<div class="ai-card-actions">' +
+              '<button class="btn btn-primary btn-sm" id="aiPlayMixBtn">▶ Play Mix (' + recTracks.length + ')</button>' +
+              '<button class="btn btn-download-all btn-sm" id="aiSelectMixBtn">☑ Select Mix for ZIP</button>' +
+            '</div>'
+          : '';
+
+        out.innerHTML = '<div class="ai-card">' +
+          '<h4>' + esc(data.playlistName || (mode === "chat" ? "AI DJ Reply" : "Custom AI Mix")) + '</h4>' +
+          '<p>' + esc(data.reply || "") + '</p>' +
+          '<p style="margin-top:.45rem;font-size:.74rem;color:var(--muted2)">Model: ' + esc(data.model || model) + '</p>' +
+          actionsHtml +
+          (cardsHtml ? '<div class="ai-track-list">' + cardsHtml + '</div>' : '') +
+        '</div>';
+
+        if (recTracks.length) {
+          $("aiPlayMixBtn").addEventListener("click", function () {
+            state.queue = recTracks.slice();
+            playTrack(recTracks[0].id);
+            toast("▶ Playing AI mix (" + recTracks.length + " tracks)");
+          });
+          $("aiSelectMixBtn").addEventListener("click", function () {
+            recTracks.forEach(function (t) { state.selected.add(t.id); });
+            renderLibrary();
+            toast("☑ Selected " + recTracks.length + " AI tracks for ZIP");
+          });
+        }
+        out.querySelectorAll("[data-ai-play]").forEach(function (b) {
+          b.addEventListener("click", function (e) {
+            e.stopPropagation();
+            playTrack(parseInt(b.getAttribute("data-ai-play"), 10));
+          });
+        });
+        out.querySelectorAll("[data-ai-dl]").forEach(function (b) {
+          b.addEventListener("click", function (e) {
+            e.stopPropagation();
+            downloadTrack(parseInt(b.getAttribute("data-ai-dl"), 10), b);
+          });
+        });
+        out.querySelectorAll(".ai-track-row").forEach(function (row) {
+          row.addEventListener("click", function () {
+            playTrack(parseInt(row.getAttribute("data-id"), 10));
+          });
+        });
+      })
+      .catch(function () {
+        setBtnLoading(btn, false);
+        out.innerHTML = '<div class="ai-card"><h4>❌ Connection Error</h4><p>Could not reach /api/openrouter.</p></div>';
+      });
+  }
+
+  function setAiOpen(open) {
+    if (!$("aiPanel")) return;
+    if (open) {
+      setQueueOpen(false);
+      $("lyricsPanel").classList.remove("open");
+      $("lyricsPanel").setAttribute("aria-hidden", "true");
+      $("playerLyrics").classList.remove("active");
+      if (!aiStatusLoaded) checkAiStatus();
+    }
+    $("aiPanel").classList.toggle("open", open);
+    $("aiPanel").setAttribute("aria-hidden", String(!open));
+    syncOverlay();
+  }
+
+  ["navAiBtn", "mobileAiBtn", "heroAiBtn"].forEach(function (id) {
+    var el = $(id);
+    if (el) el.addEventListener("click", function () {
+      $("mobileMenu").classList.remove("open");
+      setAiOpen(true);
+    });
+  });
+  if ($("aiClose")) $("aiClose").addEventListener("click", function () { setAiOpen(false); });
+  if ($("aiRefreshModelsBtn")) $("aiRefreshModelsBtn").addEventListener("click", loadOpenRouterModels);
+  if ($("aiForm")) $("aiForm").addEventListener("submit", function (e) { e.preventDefault(); runAiQuery(); });
+  document.querySelectorAll("[data-ai-prompt]").forEach(function (chip) {
+    chip.addEventListener("click", function () { runAiQuery(chip.getAttribute("data-ai-prompt")); });
+  });
+
   /* ================= QUEUE / MENU ================= */
   function setQueueOpen(open) {
     if (open) {
       $("lyricsPanel").classList.remove("open");
       $("lyricsPanel").setAttribute("aria-hidden", "true");
       $("playerLyrics").classList.remove("active");
+      if ($("aiPanel")) {
+        $("aiPanel").classList.remove("open");
+        $("aiPanel").setAttribute("aria-hidden", "true");
+      }
     }
     $("queuePanel").classList.toggle("open", open);
-    $("overlay").classList.toggle("show", open || $("lyricsPanel").classList.contains("open"));
     $("queuePanel").setAttribute("aria-hidden", String(!open));
+    syncOverlay();
   }
   $("queueBtn").addEventListener("click", function () { setQueueOpen(true); });
   $("queueClose").addEventListener("click", function () { setQueueOpen(false); });
-  $("overlay").addEventListener("click", function () { setQueueOpen(false); closeLyrics(); });
+  $("overlay").addEventListener("click", function () { setQueueOpen(false); closeLyrics(); setAiOpen(false); });
 
   $("hamburger").addEventListener("click", function () {
     var m = $("mobileMenu");
@@ -2760,7 +2986,7 @@
       if ($("lyricsPanel").classList.contains("open")) closeLyrics();
       else openLyrics(state.currentId || (state.queue[0] && state.queue[0].id) || TRACKS[0].id);
     }
-    else if (e.key === "Escape") { setQueueOpen(false); closeLyrics(); closeDlModal(); }
+    else if (e.key === "Escape") { setQueueOpen(false); closeLyrics(); setAiOpen(false); closeDlModal(); }
   });
 
   /* ================= INIT ================= */
